@@ -183,7 +183,7 @@ export default function BeanopediaPage() {
                             <div className={styles.infoIcon}>🗺️</div>
                             <h3>Terroir Matters</h3>
                             <p>
-                                The same varietal can taste dramatically different based on where it's grown.
+                                The same varietal can taste dramatically different based on where it&apos;s grown.
                                 Altitude, soil, climate, and processing all play crucial roles.
                             </p>
                         </div>

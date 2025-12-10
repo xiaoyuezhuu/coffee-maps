@@ -1,12 +1,12 @@
 'use client'
-import { useState, useEffect } from 'react'
+import { Suspense, useState, useEffect } from 'react'
 import { useSearchParams } from 'next/navigation'
 import RegionCard from '@/components/RegionCard/RegionCard'
 import Image from 'next/image'
 import subregions from '@/data/subregions.json'
 import styles from './page.module.css'
 
-export default function CoffeeAtlasPage() {
+function AtlasContent() {
     const searchParams = useSearchParams()
     const [selectedRegion, setSelectedRegion] = useState(null)
     const [filterFlavor, setFilterFlavor] = useState('all')
@@ -45,7 +45,7 @@ export default function CoffeeAtlasPage() {
                             Explore <span className={styles.highlight}>Legendary Coffee Origins</span>
                         </h1>
                         <p className={styles.heroDescription}>
-                            Journey through the world's most renowned coffee-growing subregions,
+                            Journey through the world&apos;s most renowned coffee-growing subregions,
                             each with its own unique terroir, flavor profile, and rich history.
                             Discover what makes each origin special.
                         </p>
@@ -211,5 +211,13 @@ export default function CoffeeAtlasPage() {
                 </div>
             )}
         </div>
+    )
+}
+
+export default function CoffeeAtlasPage() {
+    return (
+        <Suspense fallback={<div>Loading...</div>}>
+            <AtlasContent />
+        </Suspense>
     )
 }

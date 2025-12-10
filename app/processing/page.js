@@ -51,7 +51,7 @@ export default function ProcessingPage() {
                         </p>
                         <p>
                             The same coffee from the same farm can taste completely different
-                            depending on how it's processed. Understanding these methods unlocks
+                            depending on how it&apos;s processed. Understanding these methods unlocks
                             a deeper appreciation for the craft behind every cup.
                         </p>
                     </div>

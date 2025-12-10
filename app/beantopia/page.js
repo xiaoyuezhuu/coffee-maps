@@ -1,12 +1,12 @@
 'use client'
-import { useState, useEffect } from 'react'
+import { Suspense, useState, useEffect } from 'react'
 import Image from 'next/image'
 import { useSearchParams } from 'next/navigation'
 import VarietalCard from '@/components/VarietalCard/VarietalCard'
 import varietals from '@/data/varietals.json'
 import styles from './page.module.css'
 
-export default function BeantopiaPage() {
+function BeantopiaContent() {
     const [selectedVarietal, setSelectedVarietal] = useState(null)
     const searchParams = useSearchParams()
 
@@ -178,5 +178,13 @@ export default function BeantopiaPage() {
                 </div>
             )}
         </div>
+    )
+}
+
+export default function BeantopiaPage() {
+    return (
+        <Suspense fallback={<div>Loading...</div>}>
+            <BeantopiaContent />
+        </Suspense>
     )
 }
