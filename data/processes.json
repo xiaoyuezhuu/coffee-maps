@@ -1,0 +1,370 @@
+[
+    {
+        "id": "washed",
+        "name": "Washed / Wet Process",
+        "alternateNames": [
+            "Wet Processed",
+            "Fully Washed"
+        ],
+        "description": "The washed process is the most common processing method for specialty coffee. After harvesting, the coffee cherries are de-pulped to remove the outer fruit, then fermented in water tanks to break down the remaining mucilage before being washed clean and dried. This process highlights the intrinsic characteristics of the bean and terroir.",
+        "steps": [
+            "Harvest ripe coffee cherries",
+            "Remove outer skin and pulp (de-pulping)",
+            "Ferment in water tanks (12-48 hours) to break down mucilage",
+            "Wash thoroughly to remove all mucilage",
+            "Dry parchment coffee on patios or raised beds (10-14 days)",
+            "Remove parchment layer (dry milling)"
+        ],
+        "flavorImpact": {
+            "clarity": "Very high - clean, bright cup",
+            "acidity": "Pronounced and bright",
+            "body": "Light to medium",
+            "sweetness": "Clean, refined sweetness",
+            "commonNotes": [
+                "citrus",
+                "floral",
+                "bright fruit",
+                "tea-like",
+                "clean"
+            ]
+        },
+        "advantagesDisadvantages": {
+            "advantages": [
+                "Highlights terroir and varietal characteristics",
+                "Consistent, predictable results",
+                "Clean, bright cup profile",
+                "Lower risk of defects"
+            ],
+            "disadvantages": [
+                "Requires significant water (controversial in water-scarce regions)",
+                "Higher labor and infrastructure costs",
+                "Fermentation must be carefully monitored",
+                "Generated wastewater must be managed"
+            ]
+        },
+        "idealFor": [
+            "Ethiopia Yirgacheffe",
+            "Kenya AA",
+            "Colombia",
+            "Central American coffees"
+        ],
+        "exampleCoffees": [
+            "Ethiopian Yirgacheffe Washed",
+            "Kenyan AA from Nyeri",
+            "Colombian Huila Washed",
+            "Panama Gesha Washed"
+        ],
+        "waterUsage": "High (requires 40-150 liters per kg of green coffee)",
+        "history": "Developed in the 18th century, likely in Yemen or Ethiopia. Became widespread in the 19th century as it allowed for more consistent quality. Now the dominant method in many specialty coffee regions."
+    },
+    {
+        "id": "natural",
+        "name": "Natural / Dry Process",
+        "alternateNames": [
+            "Dry Processed",
+            "Sun-Dried",
+            "Unwashed"
+        ],
+        "description": "The natural process is the oldest method of processing coffee. Whole cherries are dried in the sun with the fruit intact, allowing the bean to absorb sugars and flavors from the cherry during the drying process. This creates complex, fruity, wine-like flavors but requires careful monitoring to prevent defects.",
+        "steps": [
+            "Harvest ripe coffee cherries (sorting crucial)",
+            "Spread whole cherries on patios or raised beds",
+            "Dry in sun for 3-4 weeks, turning regularly",
+            "Monitor moisture levels (target: 11-12%)",
+            "Remove dried cherry (dry milling)"
+        ],
+        "flavorImpact": {
+            "clarity": "Lower - more complex, sometimes murky",
+            "acidity": "Lower, rounder acidity",
+            "body": "Full, syrupy body",
+            "sweetness": "Intense, fruity sweetness",
+            "commonNotes": [
+                "berry",
+                "tropical fruit",
+                "wine",
+                "fermented",
+                "chocolate",
+                "dried fruit"
+            ]
+        },
+        "advantagesDisadvantages": {
+            "advantages": [
+                "No water required (sustainable in dry climates)",
+                "Lower processing costs and infrastructure needs",
+                "Unique, complex fruit-forward flavors",
+                "Fuller body and sweetness"
+            ],
+            "disadvantages": [
+                "Higher risk of defects (over-fermentation, mold)",
+                "Requires consistent sunny, dry weather",
+                "More labor-intensive (frequent turning)",
+                "Less consistent cup profile",
+                "Sorting and quality control crucial"
+            ]
+        },
+        "idealFor": [
+            "Ethiopia",
+            "Brazil",
+            "Yemen",
+            "Dry climate regions"
+        ],
+        "exampleCoffees": [
+            "Ethiopian Yirgacheffe Natural",
+            "Brazil Natural Bourbon",
+            "Yemen Mocha",
+            "Costa Rica Black Honey (near-natural)"
+        ],
+        "waterUsage": "Minimal to none",
+        "history": "The original processing method, used for centuries in Ethiopia and Yemen. Historically common before wet processing infrastructure developed. Rediscovered by specialty coffee movement for unique flavor profiles."
+    },
+    {
+        "id": "honey",
+        "name": "Honey /Pulped Natural Process",
+        "alternateNames": [
+            "Pulped Natural",
+            "Semi-washed"
+        ],
+        "description": "The honey process is a hybrid between washed and natural. The cherry skin is removed but varying amounts of the sticky mucilage ('honey') are left on the bean during drying. The amount of mucilage left determines the honey level (white, yellow, red, black), with more mucilage creating sweeter, fruitier coffees.",
+        "steps": [
+            "Harvest ripe cherries",
+            "De-pulp to remove outer skin",
+            "Leave varying amounts of mucilage intact",
+            "Dry beans with mucilage on raised beds (1-3 weeks)",
+            "Monitor and turn regularly to prevent fermentation defects",
+            "Remove parchment layer (dry milling)"
+        ],
+        "flavorImpact": {
+            "clarity": "Medium to high - balanced",
+            "acidity": "Moderate, balanced",
+            "body": "Medium to full (depends on honey level)",
+            "sweetness": "Enhanced sweetness, syrupy",
+            "commonNotes": [
+                "caramel",
+                "honey",
+                "stone fruit",
+                "berry",
+                "brown sugar",
+                "balanced fruit"
+            ]
+        },
+        "advantagesDisadvantages": {
+            "advantages": [
+                "Balances clarity and fruit complexity",
+                "Uses less water than washed process",
+                "Enhanced sweetness and body",
+                "Differentiation through honey levels",
+                "Good cup quality consistency"
+            ],
+            "disadvantages": [
+                "Labor-intensive drying and monitoring",
+                "Risk of over-fermentation if not carefully managed",
+                "Requires precise control and experience",
+                "Can stick together during drying"
+            ]
+        },
+        "honeyLevels": {
+            "white": "10-25% mucilage - most similar to washed",
+            "yellow": "25-50% mucilage - balanced",
+            "red": "50-75% mucilage - fruity and sweet",
+            "black": "75-100% mucilage - most similar to natural"
+        },
+        "idealFor": [
+            "Costa Rica",
+            "El Salvador",
+            "Honduras",
+            "Brazil"
+        ],
+        "exampleCoffees": [
+            "Costa Rica Yellow Honey",
+            "El Salvador Red Honey",
+            "Honduras Black Honey",
+            "Brazil Pulped Natural"
+        ],
+        "waterUsage": "Low to moderate (much less than washed)",
+        "history": "Developed in Brazil as 'pulped natural' in the 1990s. Costa Rica refined and popularized the method with their honey processing classification system. Now widely adopted throughout Central and South America."
+    },
+    {
+        "id": "anaerobic",
+        "name": "Anaerobic Fermentation",
+        "alternateNames": [
+            "Anaerobic Natural",
+            "Anaerobic Washed",
+            "Carbonic Maceration"
+        ],
+        "description": "Anaerobic fermentation involves fermenting coffee in sealed, oxygen-free tanks. This controlled environment slows fermentation and produces unique flavor compounds, resulting in intense, complex, and unusual flavor profiles. It can be combined with washed, natural, or honey processing.",
+        "steps": [
+            "Harvest and sort ripe cherries",
+            "Place whole cherries or de-pulped beans in sealed tanks",
+            "Ferment in oxygen-free environment (24-200+ hours)",
+            "Monitor pH, temperature, and time precisely",
+            "Process as washed, natural, or honey after fermentation",
+            "Dry carefully (slower than standard processing)"
+        ],
+        "flavorImpact": {
+            "clarity": "Variable - can be very complex",
+            "acidity": "Often enhanced, sometimes unusual",
+            "body": "Full and creamy",
+            "sweetness": "Intense, complex sweetness",
+            "commonNotes": [
+                "tropical fruit",
+                "wine",
+                "boozy",
+                "fermented",
+                "unusual/experimental",
+                "intense"
+            ]
+        },
+        "advantagesDisadvantages": {
+            "advantages": [
+                "Unique, distinctive flavor profiles",
+                "Highly controlled fermentation",
+                "Can add significant value",
+                "Experimental appeal for specialty market",
+                "Reproducible results with proper monitoring"
+            ],
+            "disadvantages": [
+                "Requires specialized equipment and expertise",
+                "Higher risk of defects if mismanaged",
+                "Polarizing flavors may not appeal to all",
+                "Labor and time-intensive",
+                "Expensive infrastructure"
+            ]
+        },
+        "variations": {
+            "anaerobicNatural": "Whole cherries fermented anaerobically, then dried naturally",
+            "anaerobicWashed": "Cherries fermented anaerobically, then washed and dried",
+            "carbonicMaceration": "Inspired by wine-making, whole cherries under CO₂ pressure"
+        },
+        "idealFor": [
+            "Experimental lots",
+            "Competition coffees",
+            "Premium differentiation"
+        ],
+        "exampleCoffees": [
+            "Colombia Anaerobic Natural",
+            "Costa Rica Carbonic Maceration",
+            "Panama Anaerobic Gesha",
+            "Ecuador Experimental Anaerobic"
+        ],
+        "waterUsage": "Low to moderate (depends on post-fermentation processing)",
+        "history": "Inspired by wine-making techniques (carbonic maceration). Emerged in specialty coffee in the 2010s. Colombian producer Jamison Savage (Finca El Diviso) pioneered anaerobic methods. Rapidly growing in experimental coffee circles."
+    },
+    {
+        "id": "wet-hulled",
+        "name": "Wet-Hulled / Giling Basah",
+        "alternateNames": [
+            "Semi-washed Indonesian",
+            "Giling Basah"
+        ],
+        "description": "Wet-hulling is a unique processing method primarily used in Indonesia (Sumatra, Sulawesi). The parchment layer is removed while the beans are still wet (40-50% moisture vs. 11-12% in other methods), then the beans finish drying. This creates the distinctive earthy, herbal, full-bodied profile associated with Indonesian coffees.",
+        "steps": [
+            "Harvest and de-pulp cherries",
+            "Ferment overnight to loosen mucilage",
+            "Wash to remove mucilage",
+            "Partial drying in parchment (1-2 days to 40-50% moisture)",
+            "Remove parchment while beans are still wet (wet-hulling)",
+            "Finish drying naked beans (1-2 more days)"
+        ],
+        "flavorImpact": {
+            "clarity": "Lower - earthy, rustic",
+            "acidity": "Very low, muted",
+            "body": "Full, heavy, syrupy",
+            "sweetness": "Earthy sweetness",
+            "commonNotes": [
+                "earth",
+                "herbs",
+                "cedar",
+                "tobacco",
+                "low acidity",
+                "full body",
+                "spice"
+            ]
+        },
+        "advantagesDisadvantages": {
+            "advantages": [
+                "Fast drying time (suited to humid Indonesian climate)",
+                "Distinctive flavor profile",
+                "Full body and low acidity",
+                "Traditional method suited to local conditions"
+            ],
+            "disadvantages": [
+                "Appearance often poor (blue-green beans, damage marks)",
+                "Inconsistent cup quality",
+                "Higher risk of defects",
+                "Divisive flavor profile"
+            ]
+        },
+        "idealFor": [
+            "Sumatra",
+            "Sulawesi",
+            "Java",
+            "Humid climates requiring fast drying"
+        ],
+        "exampleCoffees": [
+            "Sumatra Mandheling",
+            "Sulawesi Toraja",
+            "Java Estate Coffee"
+        ],
+        "waterUsage": "Moderate",
+        "history": "Developed in Indonesia during Dutch colonial period to quickly dry coffee in the humid climate. The method became standard practice and is now central to Indonesian coffee identity, particularly in Sumatra."
+    },
+    {
+        "id": "experimental",
+        "name": "Experimental Processing",
+        "alternateNames": [
+            "Innovative Processing",
+            "Koji Fermentation",
+            "Yeast Inoculation"
+        ],
+        "description": "Experimental processing encompasses a wide range of innovative techniques including controlled yeast inoculation, koji fermentation (using enzymes from sake production), extended fermentation, thermal processing, and more. These methods push the boundaries of coffee flavor, creating unique and sometimes polarizing profiles.",
+        "steps": [
+            "Varies greatly depending on specific experiment",
+            "May include: specific yeast/bacteria inoculation, CO₂ infusion, temperature control, extended fermentation",
+            "Precise monitoring and documentation",
+            "Often combined with other processing methods"
+        ],
+        "flavorImpact": {
+            "clarity": "Highly variable",
+            "acidity": "Variable and often unusual",
+            "body": "Often enhanced",
+            "sweetness": "Can be very intense",
+            "commonNotes": [
+                "Highly variable - experimental",
+                "wine-like",
+                "fruity",
+                "funky",
+                "unusual",
+                "innovative"
+            ]
+        },
+        "examples": [
+            {
+                "method": "Koji Fermentation",
+                "description": "Using Aspergillus oryzae (koji mold from sake) to break down sugars",
+                "flavor": "Savory, umami, unique sweetness"
+            },
+            {
+                "method": "Lactic Fermentation",
+                "description": "Inoculating with lactic acid bacteria",
+                "flavor": "Yogurt-like, creamy, tangy"
+            },
+            {
+                "method": "Thermal Shock",
+                "description": "Rapid temperature changes during fermentation",
+                "flavor": "Enhanced fruit, unique complexity"
+            }
+        ],
+        "idealFor": [
+            "Competition lots",
+            "Experimental buyers",
+            "Pushing flavor boundaries"
+        ],
+        "exampleCoffees": [
+            "Ninety Plus experimental lots",
+            "Sasa Sestic's Project Origin experiments",
+            "Various Cup of Excellence experimental lots"
+        ],
+        "waterUsage": "Variable",
+        "history": "Emerged in 2010s as specialty coffee looked beyond traditional processing. Pioneers include Sasa Sestic, Jamison Savage, and Ninety Plus. Inspired by wine, beer, and sake production. Continues to evolve rapidly."
+    }
+]

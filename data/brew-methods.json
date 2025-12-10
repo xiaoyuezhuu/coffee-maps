@@ -1,0 +1,441 @@
+[
+    {
+        "id": "v60",
+        "name": "Hario V60",
+        "category": "Pour Over",
+        "difficulty": "Intermediate to Advanced",
+        "description": "The Hario V60 is a cone-shaped dripper with spiral ribs and a large single hole. It offers exceptional control and clarity, making it a favorite among specialty coffee professionals and enthusiasts. The name comes from the 60-degree angle of the cone.",
+        "equipment": [
+            "Hario V60 dripper (size 02 recommended)",
+            "V60 paper filters",
+            "Gooseneck kettle",
+            "Scale",
+            "Timer",
+            "Carafe or mug"
+        ],
+        "grindSize": "Medium-fine (similar to table salt)",
+        "waterTemp": "92-96°C (198-205°F)",
+        "ratio": "1:15 to 1:17 (e.g., 20g coffee : 300g water)",
+        "brewTime": "2:30 - 3:30 minutes total",
+        "steps": [
+            {
+                "step": 1,
+                "action": "Rinse filter and preheat",
+                "detail": "Place filter in V60, rinse with hot water to remove paper taste and preheat the dripper. Discard rinse water.",
+                "time": "0:00"
+            },
+            {
+                "step": 2,
+                "action": "Add coffee and tare scale",
+                "detail": "Add ground coffee (20g recommended) to the filter, create a small well in the center, and zero your scale.",
+                "time": "0:00"
+            },
+            {
+                "step": 3,
+                "action": "Bloom",
+                "detail": "Pour 2-3x coffee weight in water (40-60g) in circular motion, ensuring all grounds are saturated. This releases CO₂.",
+                "time": "0:00 - 0:45"
+            },
+            {
+                "step": 4,
+                "action": "First pour",
+                "detail": "Pour water in slow, concentric circles from center outward to 150-180g total. Maintain consistent pour rate.",
+                "time": "0:45 - 1:15"
+            },
+            {
+                "step": 5,
+                "action": "Second pour",
+                "detail": "Pour to 250-280g in slow circular motions. Avoid pouring directly on the filter.",
+                "time": "1:15 - 1:45"
+            },
+            {
+                "step": 6,
+                "action": "Final pour",
+                "detail": "Pour to final weight (300g). Gently swirl the dripper to flatten the bed.",
+                "time": "1:45 - 2:15"
+            },
+            {
+                "step": 7,
+                "action": "Drawdown and serve",
+                "detail": "Allow water to drain completely. Total brew time should be 2:30-3:30. Remove dripper and enjoy!",
+                "time": "2:15 - 3:30"
+            }
+        ],
+        "tips": [
+            "Use a gooseneck kettle for precise pouring control",
+            "Pour in small concentric circles, not in one spot",
+            "Keep water level consistent during brewing",
+            "A flat coffee bed at the end indicates even extraction",
+            "Experiment with different pour patterns (pulse pours, continuous)",
+            "Fresher coffee (7-14 days off roast) works best"
+        ],
+        "troubleshooting": {
+            "tooFast": "Grind finer or pour more gently",
+            "tooSlow": "Grind coarser or pour more quickly",
+            "bitter": "Grind coarser, lower water temp, or reduce brew time",
+            "sour/weak": "Grind finer, increase water temp, or increase brew time",
+            "uneven extraction": "Ensure even saturation during bloom and pours"
+        },
+        "idealFor": [
+            "Light to medium roasts",
+            "Floral and fruity coffees",
+            "Ethiopian, Kenyan, Panamanian coffees"
+        ],
+        "yield": "1-2 cups",
+        "history": "Invented by Hario in Japan in 2005. Designed by Hario's engineers to replace the original cone drippers. The spiral ribs and large hole allow for maximum agitation and fast flow rate, requiring skill but rewarding with exceptional clarity."
+    },
+    {
+        "id": "french-press",
+        "name": "French Press",
+        "category": "Immersion",
+        "difficulty": "Beginner",
+        "description": "The French Press (cafetière) is one of the simplest and most forgiving brew methods. It uses full immersion brewing, allowing coffee grounds to steep in water before being separated by a metal mesh filter. This produces a full-bodied cup with more oils and sediment than paper-filtered methods.",
+        "equipment": [
+            "French Press (8-cup/32oz recommended)",
+            "Kettle",
+            "Scale",
+            "Timer",
+            "Stirring spoon"
+        ],
+        "grindSize": "Coarse (like breadcrumbs or sea salt)",
+        "waterTemp": "93-96°C (200-205°F)",
+        "ratio": "1:15 to 1:17 (e.g., 30g coffee : 500g water)",
+        "brewTime": "4:00 minutes total",
+        "steps": [
+            {
+                "step": 1,
+                "action": "Preheat and add coffee",
+                "detail": "Rinse French Press with hot water to preheat. Discard water. Add coarse ground coffee (30g for 500ml).",
+                "time": "0:00"
+            },
+            {
+                "step": 2,
+                "action": "Add water and stir",
+                "detail": "Pour all hot water (500g) over grounds, ensuring full saturation. Start timer immediately.",
+                "time": "0:00"
+            },
+            {
+                "step": 3,
+                "action": "Stir",
+                "detail": "After 1 minute, gently stir the crust that forms on top to ensure even extraction.",
+                "time": "1:00"
+            },
+            {
+                "step": 4,
+                "action": "Place lid",
+                "detail": "Place lid on French Press with plunger pulled all the way up. Do not press yet.",
+                "time": "1:00"
+            },
+            {
+                "step": 5,
+                "action": "Wait",
+                "detail": "Let coffee steep undisturbed.",
+                "time": "1:00 - 4:00"
+            },
+            {
+                "step": 6,
+                "action": "Press and serve",
+                "detail": "Slowly press plunger down with steady, even pressure. Pour immediately to prevent over-extraction.",
+                "time": "4:00"
+            }
+        ],
+        "tips": [
+            "Use coarse grind to prevent over-extraction and sludge",
+            "Press slowly and steadily - don't force it",
+            "Pour coffee immediately after pressing to prevent continued extraction",
+            "For cleaner cup, let coffee rest 30 seconds after pressing before pouring",
+            "Consider using a paper filter under the plunger for cleaner cup",
+            "Don't leave coffee sitting in the press"
+        ],
+        "troubleshooting": {
+            "hardToPress": "Grind coarser or reduce coffee dose",
+            "tooMuchSediment": "Grind coarser or pour more gently",
+            "bitter": "Reduce brew time to 3-3:30 minutes or use cooler water",
+            "weak": "Grind slightly finer or increase brew time to 4:30-5:00 minutes",
+            "uneven": "Ensure all grounds are saturated and stirred"
+        },
+        "idealFor": [
+            "Medium to dark roasts",
+            "Full-bodied coffees",
+            "Breakfast blends",
+            "Colombian, Brazilian, Guatemalan"
+        ],
+        "yield": "2-4 cups",
+        "history": "Patented by Italian designer Attilio Calimani in 1929, though similar designs existed earlier. The modern French Press was perfected by Swiss designer Faliero Bondanini in 1958 and manufactured by Danish company Bodum. Despite the name, it's actually Italian/Danish in origin!"
+    },
+    {
+        "id": "aeropress",
+        "name": "AeroPress",
+        "category": "Immersion / Pressure",
+        "difficulty": "Intermediate",
+        "description": "The AeroPress is a unique brewing device that uses air pressure to push water through coffee grounds. It's incredibly versatile, portable, and forgiving. There are countless recipe variations, and it's become a favorite for travel and experimentation. The annual World AeroPress Championship showcases creative brewing techniques.",
+        "equipment": [
+            "AeroPress",
+            "AeroPress filter (paper or metal)",
+            "Kettle",
+            "Scale",
+            "Timer",
+            "Stirring paddle",
+            "Mug or carafe"
+        ],
+        "grindSize": "Medium-fine (finer than pour over, coarser than espresso)",
+        "waterTemp": "80-92°C (175-198°F) - varies greatly by recipe",
+        "ratio": "1:15 to 1:17 (standard), or concentrated for dilution",
+        "brewTime": "1:00 - 2:30 minutes",
+        "steps": [
+            {
+                "step": 1,
+                "action": "Setup (Standard Method)",
+                "detail": "Place filter in cap, rinse with hot water. Attach cap to chamber. Place chamber on mug with plunger slightly inserted.",
+                "time": "0:00"
+            },
+            {
+                "step": 2,
+                "action": "Add coffee",
+                "detail": "Add 15-18g of medium-fine ground coffee to the chamber.",
+                "time": "0:00"
+            },
+            {
+                "step": 3,
+                "action": "Add water",
+                "detail": "Pour 250g of hot water, starting timer immediately. Stir for 10 seconds.",
+                "time": "0:00 - 0:10"
+            },
+            {
+                "step": 4,
+                "action": "Steep",
+                "detail": "Insert plunger slightly to create pressure seal. Let steep.",
+                "time": "0:10 - 1:30"
+            },
+            {
+                "step": 5,
+                "action": "Press",
+                "detail": "Press slowly and steadily over 20-30 seconds until you hear/feel air. Stop before grounds are exposed.",
+                "time": "1:30 - 2:00"
+            },
+            {
+                "step": 6,
+                "action": "Serve",
+                "detail": "Remove AeroPress, dilute if using concentrated recipe. Clean immediately for easy cleanup.",
+                "time": "2:00"
+            }
+        ],
+        "variations": [
+            {
+                "name": "Inverted Method",
+                "description": "Flip AeroPress upside down for full immersion without dripping. More control but riskier.",
+                "pros": "Full immersion, no dripping during brew",
+                "cons": "Risk of spilling hot coffee when flipping"
+            },
+            {
+                "name": "Concentrated/Dilute",
+                "description": "Use less water for strong concentrate, then dilute to taste. Similar to Americano.",
+                "pros": "Consistent results, easier to dial in",
+                "cons": "Extra step"
+            },
+            {
+                "name": "Cold Brew AeroPress",
+                "description": "Use cold water and steep 12-24 hours for cold brew concentrate.",
+                "pros": "Makes cold brew without special equipment",
+                "cons": "Long brew time"
+            }
+        ],
+        "tips": [
+            "Experiment! AeroPress is forgiving and rewards experimentation",
+            "Lower water temperature (80-85°C) can reduce bitterness",
+            "Metal filter produces fuller body; paper filter = cleaner cup",
+            "Perfect for travel - durable and requires no electricity",
+            "Try different recipes from World AeroPress Championship winners",
+            "Clean immediately - takes 10 seconds and prevents staining"
+        ],
+        "troubleshooting": {
+            "tooHardToPress": "Grind coarser or reduce coffee dose",
+            "waterLeaks": "Ensure filter is properly seated and cap is tight",
+            "weak": "Grind finer, increase brew time, or use less water",
+            "bitter": "Lower water temp, reduce brew time, or grind coarser",
+            "channeling": "Stir well and distribute grounds evenly"
+        },
+        "idealFor": [
+            "Any coffee!",
+            "Travel",
+            "Single servings",
+            "Experimentation"
+        ],
+        "yield": "1 cup (or concentrate for 2-3)",
+        "history": "Invented by Aerobie president Alan Adler in 2005. Adler wanted to make a single cup of coffee that wasn't bitter. The device became a cult favorite and spawned the World AeroPress Championship in 2008. Over 2 million sold worldwide."
+    },
+    {
+        "id": "chemex",
+        "name": "Chemex",
+        "category": "Pour Over",
+        "difficulty": "Intermediate",
+        "description": "The Chemex is an elegant hourglass-shaped pour over brewer invented in 1941. It uses proprietary thick paper filters that produce an exceptionally clean cup with clarity and brightness. It's famous for its beautiful mid-century design (in MoMA's permanent collection) and produces a tea-like cup with minimal oils or sediment.",
+        "equipment": [
+            "Chemex brewer (6-cup or 8-cup)",
+            "Chemex bonded filters",
+            "Gooseneck kettle",
+            "Scale",
+            "Timer"
+        ],
+        "grindSize": "Medium to medium-coarse (like kosher salt)",
+        "waterTemp": "93-96°C (200-205°F)",
+        "ratio": "1:15 to 1:17 (e.g., 42g coffee : 700g water for 6-cup)",
+        "brewTime": "4:00 - 5:00 minutes total",
+        "steps": [
+            {
+                "step": 1,
+                "action": "Rinse filter",
+                "detail": "Unfold filter with 3-layer side facing spout. Rinse thoroughly with hot water to remove paper taste and preheat Chemex. Discard water.",
+                "time": "0:00"
+            },
+            {
+                "step": 2,
+                "action": "Add coffee",
+                "detail": "Add grounds (42g for 6-cup) and create a flat bed. Tare scale.",
+                "time": "0:00"
+            },
+            {
+                "step": 3,
+                "action": "Bloom",
+                "detail": "Pour 80-100g water (2x coffee weight) in spirals from center out. Let bloom for 30-45 seconds.",
+                "time": "0:00 - 0:45"
+            },
+            {
+                "step": 4,
+                "action": "First pour",
+                "detail": "Pour in slow spirals to 300g total. Avoid pouring on filter or disturbing bloom.",
+                "time": "0:45 - 1:45"
+            },
+            {
+                "step": 5,
+                "action": "Second pour",
+                "detail": "Continue slow spiral pour to 500g.",
+                "time": "1:45 - 2:45"
+            },
+            {
+                "step": 6,
+                "action": "Final pour",
+                "detail": "Pour to final weight (700g). Very gentle pour at this stage.",
+                "time": "2:45 - 3:30"
+            },
+            {
+                "step": 7,
+                "action": "Drawdown",
+                "detail": "Allow complete drawdown. Total time should be around 4-5 minutes. Remove filter and serve.",
+                "time": "3:30 - 5:00"
+            }
+        ],
+        "tips": [
+            "Rinse filter thoroughly - Chemex filters are very thick",
+            "Keep 3-layer side of filter against spout for better air flow",
+            "Pour slowly and gently - Chemex drawdown is slower than V60",
+            "For cleaner cup, remove filter before complete drawdown",
+            "Makes great batch brew for multiple people",
+            "The thick filter removes most oils - expect tea-like clarity"
+        ],
+        "troubleshooting": {
+            "tooSlow": "Grind coarser or pour slightly faster",
+            "weak": "Grind finer or increase ratio",
+            "bitter": "Grind coarser or reduce brew time",
+            "filterCollapse": "Ensure 3-layer side is against spout, rinse filter properly",
+            "channeling": "Create flat bed and pour evenly"
+        },
+        "idealFor": [
+            "Light roasts",
+            "Floral/delicate coffees",
+            "Ethiopian, Kenyan, Panama Gesha",
+            "Batch brewing"
+        ],
+        "yield": "3-4 cups (6-cup model)",
+        "history": "Invented in 1941 by German chemist Peter Schlumbohm. The design combines function and beauty, earning a place in MoMA's collection and the Illinois Institute of Technology's '100 Best Designed Products'. The proprietary filter is 20-30% heavier than standard filters."
+    },
+    {
+        "id": "espresso",
+        "name": "Espresso",
+        "category": "Pressure",
+        "difficulty": "Advanced",
+        "description": "Espresso is a concentrated coffee brewed by forcing hot water through finely ground coffee under high pressure (9 bars). It's the foundation of milk-based drinks (lattes, cappuccinos) and requires precise control of grind, dose, yield, and time. Truly mastering espresso takes significant practice and equipment.",
+        "equipment": [
+            "Espresso machine (with 9 bar pump)",
+            "Quality burr grinder (stepless recommended)",
+            "Scale",
+            "Timer",
+            "Portafilter and basket",
+            "Tamper",
+            "Distribution tool (optional)"
+        ],
+        "grindSize": "Fine (like powdered sugar or slightly coarser)",
+        "waterTemp": "90-96°C (195-205°F)",
+        "ratio": "1:2 to 1:2.5 (e.g., 18g in : 36-45g out)",
+        "brewTime": "25-35 seconds from button press",
+        "steps": [
+            {
+                "step": 1,
+                "action": "Prepare machine",
+                "detail": "Ensure machine is fully warmed up (20-30 min). Flush group head to stabilize temperature. Preheat portafilter.",
+                "time": "0:00"
+            },
+            {
+                "step": 2,
+                "action": "Dose and distribute",
+                "detail": "Grind 18g directly into portafilter (for double shot). Distribute grounds evenly using WDT or distribution tool.",
+                "time": "0:00"
+            },
+            {
+                "step": 3,
+                "action": "Tamp",
+                "detail": "Tamp with ~30lbs of even, level pressure. Surface should be flat and smooth.",
+                "time": "0:00"
+            },
+            {
+                "step": 4,
+                "action": "Lock and brew",
+                "detail": "Wipe portafilter rim clean. Lock into group head. Place cup on scale under spout. Start timer and begin extraction.",
+                "time": "0:00"
+            },
+            {
+                "step": 5,
+                "action": "Monitor extraction",
+                "detail": "Espresso should begin flowing after 5-8 seconds. Should look like warm honey dropping. Color shifts from dark to lighter.",
+                "time": "0:00 - 0:30"
+            },
+            {
+                "step": 6,
+                "action": "Stop extraction",
+                "detail": "Stop at desired yield (36-45g) around 25-35 seconds. Remove cup.",
+                "time": "0:25 - 0:35"
+            },
+            {
+                "step": 7,
+                "action": "Evaluate and adjust",
+                "detail": "Taste and evaluate. Adjust grind, dose, or time for next shot. Clean portafilter immediately.",
+                "time": "0:35"
+            }
+        ],
+        "tips": [
+            "Grind fresh right before brewing - espresso oxidizes quickly",
+            "Dial in with small adjustments - espresso is very sensitive",
+            "Time from button press, not first drip",
+            "Watch the flow - should be steady, not spurting or dripping",
+            "Pull a test shot to warm up portafilter and stabilize group",
+            "Consistency is key: same dose, same yield, same time",
+            "Different origins and roasts require different parameters"
+        ],
+        "troubleshooting": {
+            "tooFast": "Grind finer, increase dose, or tamp harder",
+            "tooSlow": "Grind coarser, decrease dose,or ease tamping pressure",
+            "sour": "Extract longer, increase temp, or grind finer",
+            "bitter": "Extract shorter, decrease temp, or grind coarser",
+            "channeling": "Improve distribution, ensure level tamp, check basket for damage",
+            "weak": "Increase dose or grind finer"
+        },
+        "idealFor": [
+            "All coffee origins and roasts",
+            "Milk drinks",
+            "Straight shots",
+            "Medium to dark roasts traditional, light roasts modern"
+        ],
+        "yield": "1 double shot (60-70ml/ 2oz)",
+        "history": "Invented in Italy in early 1900s. Angel Moriondo patented early steam-driven machines in 1884. Luigi Bezzera improved the design in 1901. Achille Gaggia invented the lever machine creating 'crema' in 1938. Modern pump-driven machines standardized 9 bar pressure in the 1960s. Espresso culture is foundational to Italian coffee tradition."
+    }
+]

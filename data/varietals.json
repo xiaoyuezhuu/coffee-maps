@@ -1,0 +1,745 @@
+[
+    {
+        "id": "gesha",
+        "image": "/images/varietals/gesha_flavor.png",
+        "name": "Gesha / Geisha",
+        "origin": "Ethiopia",
+        "family": "Typica",
+        "flavorProfile": [
+            "floral",
+            "jasmine",
+            "bergamot",
+            "tropical fruit",
+            "tea-like",
+            "honey"
+        ],
+        "idealAltitude": "1500-2000m",
+        "description": "Gesha (also spelled Geisha) is one of the most sought-after and expensive coffee varietals in the world. Originally discovered in the Gesha village of Ethiopia in the 1930s, it gained international fame when Hacienda La Esmeralda in Panama won the Best of Panama auction in 2004. Known for its distinctive floral and tea-like characteristics, Gesha commands premium prices due to its exceptional cup quality and low yields.",
+        "characteristics": {
+            "yieldPotential": "Low",
+            "diseaseResistance": "Moderate to low",
+            "optimalProcessing": [
+                "washed",
+                "natural",
+                "honey"
+            ],
+            "cupQuality": "Exceptional"
+        },
+        "famousProducers": [
+            "Hacienda La Esmeralda (Panama)",
+            "Ninety Plus Gesha Estates (Panama)",
+            "Finca Deborah (Panama)",
+            "Gesha Village Estate (Ethiopia)"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "kalita",
+            "chemex"
+        ],
+        "tastingNotes": "Expect pronounced floral notes reminiscent of jasmine and rose, with bright citrus acidity, complex tropical fruit flavors, and a tea-like body. The finish is long and clean with honeyed sweetness.",
+        "history": "Discovered in Gesha, Ethiopia in 1931, seeds were brought to Costa Rica in the 1950s, then to Panama in the 1960s. It remained relatively unknown until Hacienda La Esmeralda's championship win transformed it into the world's most expensive coffee.",
+        "price": "Ultra-premium ($100-350+ per pound)"
+    },
+    {
+        "id": "bourbon",
+        "image": "/images/varietals/bourbon_flavor.png",
+        "name": "Bourbon",
+        "origin": "Yemen / Bourbon Island (Réunion)",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "caramel",
+            "chocolate",
+            "fruit",
+            "butter",
+            "brown sugar"
+        ],
+        "idealAltitude": "1100-2000m",
+        "description": "Bourbon is a natural mutation of the Typica variety and one of the most important coffee varietals in the world. Named after the island of Bourbon (now Réunion) in the Indian Ocean where it was first cultivated, it's prized for its sweet, balanced flavor and is the parent of many other varietals. Bourbon comes in several sub-varieties including Red Bourbon, Yellow Bourbon, and Pink Bourbon.",
+        "characteristics": {
+            "yieldPotential": "Moderate (20-30% higher than Typica)",
+            "diseaseResistance": "Low to moderate",
+            "optimalProcessing": [
+                "washed",
+                "pulped natural",
+                "natural"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "Fazenda Santa Ines (Brazil)",
+            "Rwanda coffee cooperatives",
+            "Burundi farms",
+            "Finca El Injerto (Guatemala)"
+        ],
+        "idealBrewMethods": [
+            "french press",
+            "v60",
+            "aeropress",
+            "espresso"
+        ],
+        "tastingNotes": "Classic sweet profile with caramel and chocolate notes, balanced acidity, medium to full body. Often exhibits fruity characteristics ranging from apple to cherry depending on terroir and processing.",
+        "history": "Originated from the Yemeni Typica brought to Bourbon Island in the early 1700s. From there, it spread to Brazil and Latin America in the 1800s, becoming one of the foundational varietals of specialty coffee.",
+        "price": "Moderate to premium ($15-40 per pound)"
+    },
+    {
+        "id": "typica",
+        "image": "/images/varietals/typica_flavor.png",
+        "name": "Typica",
+        "origin": "Yemen / Ethiopia",
+        "family": "Typica",
+        "flavorProfile": [
+            "clean",
+            "sweet",
+            "complex",
+            "floral",
+            "citrus"
+        ],
+        "idealAltitude": "900-1800m",
+        "description": "Typica is one of the two foundational arabica coffee varietals (along with Bourbon). It's the genetic ancestor of many modern coffee varieties and is known for its excellent cup quality, particularly its clean sweetness and complex flavor. However, it's susceptible to diseases and has relatively low yields, making it less commercially viable but highly prized by specialty roasters.",
+        "characteristics": {
+            "yieldPotential": "Low",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed",
+                "honey"
+            ],
+            "cupQuality": "Excellent to exceptional"
+        },
+        "famousProducers": [
+            "Jamaica Blue Mountain estates",
+            "Hawaiian Kona farms",
+            "Indonesia Sumatra",
+            "Peru specialty farms"
+        ],
+        "idealBrewMethods": [
+            "chemex",
+            "v60",
+            "kalita"
+        ],
+        "tastingNotes": "Clean cup with sweet, complex flavors. Often displays floral notes, bright citrus acidity, and a silky body. The flavor varies significantly based on terroir but typically maintains elegance and clarity.",
+        "history": "Believed to originate from Yemen coffee that was transported to India (then Java) by Dutch traders in the 1600s. From Java, it spread across the tropical coffee belt, giving rise to numerous regional cultivars.",
+        "price": "Premium ($20-60 per pound)"
+    },
+    {
+        "id": "sl28",
+        "image": "/images/varietals/sl28-varietal.png",
+        "name": "SL28",
+        "origin": "Kenya",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "black currant",
+            "citrus",
+            "complex",
+            "winey",
+            "berry"
+        ],
+        "idealAltitude": "1500-2100m",
+        "description": "SL28 was developed by Scott Laboratories (hence 'SL') in Kenya in the 1930s. Selected for drought tolerance and quality, it has become synonymous with Kenyan coffee's bright, fruity, and complex character. It's particularly known for its distinctive black currant and winey notes.",
+        "characteristics": {
+            "yieldPotential": "Low to moderate",
+            "diseaseResistance": "Poor (susceptible to major diseases)",
+            "optimalProcessing": [
+                "washed",
+                "Kenyan double-fermentation"
+            ],
+            "cupQuality": "Exceptional"
+        },
+        "famousProducers": [
+            "Kenyan AA cooperatives",
+            "Kieni Factory (Kenya)",
+            "Gatomboya Factory (Kenya)",
+            "Colombia high-altitude farms (transplanted)"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "kalita",
+            "clever",
+            "cold brew"
+        ],
+        "tastingNotes": "Intense black currant and berry notes, bright citrus acidity, complex winey characteristics, full body. Often described as having a 'juicy' quality with exceptional clarity and sweetness.",
+        "history": "Developed in 1935 by Scott Laboratories in Kenya through selection from Bourbon lines, specifically chosen for productivity and drought resistance while maintaining cup quality. It's been cultivated primarily in Kenya but has recently been planted in Colombia and Central America.",
+        "price": "Premium ($25-50 per pound)"
+    },
+    {
+        "id": "caturra",
+        "image": "/images/varietals/caturra-varietal.png",
+        "name": "Caturra",
+        "origin": "Brazil",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "citrus",
+            "caramel",
+            "chocolate",
+            "nuts"
+        ],
+        "idealAltitude": "500-1700m",
+        "description": "Caturra is a natural mutation of Bourbon discovered in Brazil. It's characterized by a dwarf stature which allows for denser planting. While it produces good cup quality, it requires intensive care and fertilization. It's widely grown throughout Latin America and forms the basis for many modern hybrids.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed",
+                "honey",
+                "natural"
+            ],
+            "cupQuality": "Good to excellent"
+        },
+        "famousProducers": [
+            "Colombian coffee farms",
+            "Costa Rican micro-lots",
+            "El Salvador estates",
+            "Brazil specialty lots"
+        ],
+        "idealBrewMethods": [
+            "espresso",
+            "moka pot",
+            "french press",
+            "drip"
+        ],
+        "tastingNotes": "Bright citrus acidity, good sweetness with caramel and chocolate notes. Medium body with clean finish. Cup quality varies based on altitude and care.",
+        "history": "Discovered near Caturra, São Paulo, Brazil in 1937. It spread rapidly through Latin America due to its compact size and productivity, becoming a foundation for Colombian and Central American coffee production.",
+        "price": "Moderate ($12-30 per pound)"
+    },
+    {
+        "id": "pacamara",
+        "image": "/images/varietals/pacamara-varietal.png",
+        "name": "Pacamara",
+        "origin": "El Salvador",
+        "family": "Hybrid (Pacas x Maragogipe)",
+        "flavorProfile": [
+            "floral",
+            "fruit",
+            "chocolate",
+            "complex",
+            "creamy"
+        ],
+        "idealAltitude": "1200-1600m",
+        "description": "Pacamara is a hybrid created in El Salvador in 1958, combining the Pacas (a Bourbon mutation) and Maragogipe (a Typica mutation known for large beans). The result is a varietal with exceptionally large beans that produce a complex, heavy-bodied cup. It's particularly celebrated in El Salvador and Central America.",
+        "characteristics": {
+            "yieldPotential": "Moderate",
+            "diseaseResistance": "Moderate",
+            "optimalProcessing": [
+                "washed",
+                "honey",
+                "natural"
+            ],
+            "cupQuality": "Excellent to exceptional"
+        },
+        "famousProducers": [
+            "El Salvador Cup of Excellence winners",
+            "Finca Kilimanjaro (El Salvador)",
+            "Santa Leticia (El Salvador)",
+            "Guatemala specialty estates"
+        ],
+        "idealBrewMethods": [
+            "french press",
+            "clever",
+            "aeropress",
+            "cold brew"
+        ],
+        "tastingNotes": "Complex and balanced with floral notes, stone fruit, chocolate, and a creamy, syrupy body. The large bean size contributes to unique flavor development and a full mouthfeel.",
+        "history": "Created in 1958 at the Salvadoran Institute for Coffee Research (ISIC). Despite initial resistance, it gained recognition in competition and is now highly sought after for specialty lots.",
+        "price": "Premium ($25-55 per pound)"
+    },
+    {
+        "id": "castillo",
+        "image": "/images/varietals/castillo-varietal.png",
+        "name": "Castillo",
+        "origin": "Colombia",
+        "family": "Hybrid (Caturra x Timor Hybrid)",
+        "flavorProfile": [
+            "fruity",
+            "citrus",
+            "herbal",
+            "smooth"
+        ],
+        "idealAltitude": "1000-2000m",
+        "description": "Castillo is the most widely grown coffee variety in Colombia, developed by Cenicafé to combat leaf rust (roya). Released in 2005, it was initially controversial but has proven capable of producing high-quality specialty cups. It is known for its smoothness, high productivity, and resistance to disease.",
+        "characteristics": {
+            "yieldPotential": "Very High",
+            "diseaseResistance": "High (Resistant to Leaf Rust)",
+            "optimalProcessing": [
+                "washed",
+                "honey"
+            ],
+            "cupQuality": "Good to Very Good"
+        },
+        "famousProducers": [
+            "Colombian Coffee Federation",
+            "Finca El Paraiso (Colombia)"
+        ],
+        "idealBrewMethods": [
+            "drip",
+            "espresso",
+            "aeropress"
+        ],
+        "tastingNotes": "Smooth and balanced with fruity notes of cherry and citrus, often accompanied by herbal or chocolate undertones. Clean acidity and medium body.",
+        "history": "Developed over decades by Cenicafé in Colombia. It was bred to save the Colombian coffee industry from the devastating effects of coffee leaf rust.",
+        "price": "Moderate ($15-30 per pound)"
+    },
+    {
+        "id": "catuai",
+        "image": "/images/varietals/catuai-varietal.png",
+        "name": "Catuai",
+        "origin": "Brazil",
+        "family": "Hybrid (Mundo Novo x Caturra)",
+        "flavorProfile": [
+            "sweet",
+            "nutty",
+            "chocolate",
+            "balanced"
+        ],
+        "idealAltitude": "1000-1700m",
+        "description": "Catuai is a high-yielding hybrid developed in Brazil. It combines the productivity of Caturra with the hardiness of Mundo Novo. It is widely planted across Central and South America. Catuai produces a sweet cup with good acidity and is a reliable workhorse for many farmers.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Low to Moderate",
+            "optimalProcessing": [
+                "natural",
+                "pulped natural",
+                "washed"
+            ],
+            "cupQuality": "Good to Excellent"
+        },
+        "famousProducers": [
+            "Brazilian Cerrado Farms",
+            "Panama Highlands",
+            "Costa Rica Cooperatives"
+        ],
+        "idealBrewMethods": [
+            "espresso",
+            "french press",
+            "moka pot"
+        ],
+        "tastingNotes": "Sweet and rounded with pronounced chocolate and nut flavors. Acidity is often citric but balanced. Very versatile in blends and as a single origin.",
+        "history": "Created by the Instituto Agronômico de Campinas (IAC) in Brazil in 1949 and released in 1972. It quickly became a favorite due to its small size and high yield.",
+        "price": "Moderate ($15-35 per pound)"
+    },
+    {
+        "id": "maragogype",
+        "image": "/images/varietals/Maragogype-varietal.png",
+        "name": "Maragogype",
+        "origin": "Brazil",
+        "family": "Typica Mutation",
+        "flavorProfile": [
+            "delicate",
+            "fruit",
+            "spicy",
+            "complex"
+        ],
+        "idealAltitude": "1200-1600m",
+        "description": "Known as the 'Elephant Bean' due to its enormous size, Maragogype is a spontaneous mutation of Typica. It produces a distinctive cup that is often delicate and tea-like. While yields are low, its unique appearance and flavor profile make it a sought-after novelty in the specialty market.",
+        "characteristics": {
+            "yieldPotential": "Low",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed",
+                "natural"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "Nicaragua Giant beans",
+            "Guatemala Cobán"
+        ],
+        "idealBrewMethods": [
+            "chemex",
+            "pour over"
+        ],
+        "tastingNotes": "Delicate and tea-like body with subtle fruit and spice notes. Often displays a clean, sweet acidity and a smooth mouthfeel.",
+        "history": "Discovered in 1870 near the town of Maragogipe in Bahia, Brazil. It is one of the parents of the Pacamara varietal.",
+        "price": "Premium ($25-60 per pound)"
+    },
+    {
+        "id": "pacas",
+        "image": "/images/varietals/pacas-varietal.png",
+        "name": "Pacas",
+        "origin": "El Salvador",
+        "family": "Bourbon Mutation",
+        "flavorProfile": [
+            "floral",
+            "spicy",
+            "citrus",
+            "sweet"
+        ],
+        "idealAltitude": "1000-1500m",
+        "description": "Pacas is a natural mutation of the Bourbon varietal, discovered in El Salvador. It is smaller and more productive than Bourbon, with good cup quality. It is a parent of the famous Pacamara varietal and is valued for its resilience and adaptability.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed",
+                "honey",
+                "natural"
+            ],
+            "cupQuality": "Good to Excellent"
+        },
+        "famousProducers": [
+            "El Salvador Santa Ana",
+            "Honduras Specialty"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "drip",
+            "cold brew"
+        ],
+        "tastingNotes": "Similar to Bourbon but often with more spice and floral notes. Balanced acidity, medium body, and good sweetness.",
+        "history": "Discovered in 1949 on the San Rafael farm owned by the Pacas family in El Salvador.",
+        "price": "Moderate ($15-40 per pound)"
+    },
+    {
+        "id": "ethiopian-heirloom",
+        "image": "/images/varietals/Ethiopian-Heirloom-varietal.png",
+        "name": "Ethiopian Heirloom",
+        "origin": "Ethiopia",
+        "family": "Heirloom",
+        "flavorProfile": [
+            "floral",
+            "citrus",
+            "berry",
+            "tea-like"
+        ],
+        "idealAltitude": "1500-2200m",
+        "description": "Ethiopian Heirloom refers to the thousands of indigenous coffee varieties found in Ethiopia, the birthplace of coffee. Many of these have yet to be genetically classified. They are prized for their incredible diversity and complexity, often showcasing the distinct terroir of regions like Yirgacheffe and Sidama.",
+        "characteristics": {
+            "yieldPotential": "Variable",
+            "diseaseResistance": "Moderate",
+            "optimalProcessing": [
+                "washed",
+                "natural"
+            ],
+            "cupQuality": "Exceptional"
+        },
+        "famousProducers": [
+            "Yirgacheffe Cooperatives",
+            "Sidama Unions",
+            "Guji Zone Farms"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "kalita",
+            "chemex",
+            "cold brew"
+        ],
+        "tastingNotes": "Highly complex and diverse. Washed heirlooms often present bright citrus, jasmine, and tea notes, while naturals offer intense berry, wine, and tropical fruit flavors.",
+        "history": "These varieties have grown wild in Ethiopian forests for centuries. They represent the original genetic diversity of Coffea arabica.",
+        "price": "Moderate to Premium ($20-50 per pound)"
+    },
+    {
+        "id": "mundo-novo",
+        "image": "/images/varietals/mundo-novo-varietal.png",
+        "name": "Mundo Novo",
+        "origin": "Brazil",
+        "family": "Hybrid (Sumatra Typica x Bourbon)",
+        "flavorProfile": [
+            "sweet",
+            "nutty",
+            "low acidity",
+            "thick body"
+        ],
+        "idealAltitude": "1000-1700m",
+        "description": "Mundo Novo is a natural hybrid of Sumatra Typica and Red Bourbon. It is a tall, vigorous plant with high productivity and good disease resistance. It is a major commercial variety in Brazil, known for its solid, reliable cup profile.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Moderate",
+            "optimalProcessing": [
+                "natural",
+                "pulped natural"
+            ],
+            "cupQuality": "Good"
+        },
+        "famousProducers": [
+            "Minas Gerais Farms (Brazil)",
+            "São Paulo Estates"
+        ],
+        "idealBrewMethods": [
+            "espresso",
+            "french press",
+            "moka pot"
+        ],
+        "tastingNotes": "Sweet, low acidity, and heavy body with prominent nutty and woody notes. Excellent base for espresso blends.",
+        "history": "Discovered in Brazil in 1943. It was selected by the Instituto Agronômico de Campinas (IAC) and released for commercial cultivation in 1952.",
+        "price": "Affordable ($10-20 per pound)"
+    },
+    {
+        "id": "sl34",
+        "image": "/images/varietals/sl34-varietal.png",
+        "name": "SL34",
+        "origin": "Kenya",
+        "family": "Typica",
+        "flavorProfile": [
+            "fruity",
+            "winey",
+            "citrus",
+            "sweet"
+        ],
+        "idealAltitude": "1500-2100m",
+        "description": "SL34 is another Scott Laboratories selection from Kenya. While SL28 involves Bourbon genetics, SL34 was selected from a single tree of 'French Mission' Typica. It is known for high cup quality, although it is susceptible to Coffee Berry Disease.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "Nyeri Cooperatives",
+            "Kirinyaga Factories"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "chemex",
+            "clever"
+        ],
+        "tastingNotes": "Heavy body with a jammy sweetness. Complex fruit acidity, often with notes of dark berries and citrus. Slightly distinct from the sharper acidity of SL28.",
+        "history": "Selected by Scott Laboratories in Kenya in the late 1930s from French Mission stock.",
+        "price": "Premium ($25-50 per pound)"
+    },
+    {
+        "id": "java",
+        "image": "/images/varietals/java-varietal.png",
+        "name": "Java",
+        "origin": "Indonesia / Ethiopia",
+        "family": "Typica (Abyssinia)",
+        "flavorProfile": [
+            "floral",
+            "spicy",
+            "citrus",
+            "smooth"
+        ],
+        "idealAltitude": "1000-1600m",
+        "description": "The Java varietal has a long and confused history but is essentially a selection of Ethiopian 'Abyssinia' landrace coffee. It is resistant to Coffee Berry Disease. In recent years, it has gained popularity in Central America for its unique, high-quality cup.",
+        "characteristics": {
+            "yieldPotential": "Moderate",
+            "diseaseResistance": "Moderate (Resistant to CBD)",
+            "optimalProcessing": [
+                "washed",
+                "honey"
+            ],
+            "cupQuality": "Very Good to Excellent"
+        },
+        "famousProducers": [
+            "Cameroon Farms",
+            "Nicaraguan Java",
+            "Bolivia specialty lots"
+        ],
+        "idealBrewMethods": [
+            "pour over",
+            "aeropress"
+        ],
+        "tastingNotes": "Clean and smooth with floral, spicy, and citrus notes. Can be quite delicate and tea-like, similar to some Ethiopian coffees.",
+        "history": "Originally introduced to Java from Ethiopia in the 19th century. In the mid-20th century, it was taken to Cameroon and later to Central America.",
+        "price": "Moderate to Premium ($18-40 per pound)"
+    },
+    {
+        "id": "pink-bourbon",
+        "image": "/images/varietals/pink-burbon-varietal.png",
+        "name": "Pink Bourbon",
+        "origin": "Colombia",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "grapefruit",
+            "floral",
+            "sweet",
+            "complex"
+        ],
+        "idealAltitude": "1600-2000m",
+        "description": "Pink Bourbon is a rare hybrid of Red and Yellow Bourbon. It is extremely difficult to isolate and maintain, as the recessive genes easily revert to Red or Yellow. It is highly prized for its vibrant acidity and complex floral sweetness.",
+        "characteristics": {
+            "yieldPotential": "Moderate",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed"
+            ],
+            "cupQuality": "Exceptional"
+        },
+        "famousProducers": [
+            "Huila, Colombia Farms",
+            "San Adolfo Producers"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "kalita",
+            "chemex"
+        ],
+        "tastingNotes": "Renowned for its pink/red fruit notes like grapefruit and strawberry, combined with elegant floral aromatics and a silky body.",
+        "history": "Discovered and popularized in the Huila region of Colombia. Farmers noticed the unique pink ripe cherries and separated them for cultivation.",
+        "price": "Premium ($30-60 per pound)"
+    },
+    {
+        "id": "sudan-rume",
+        "image": "/images/varietals/sudan-rume-varietal.png",
+        "name": "Sudan Rume",
+        "origin": "Sudan",
+        "family": "Landrace",
+        "flavorProfile": [
+            "cardamom",
+            "spice",
+            "tea-like",
+            "floral"
+        ],
+        "idealAltitude": "1600-2000m",
+        "description": "Sudan Rume is a legendary wild variety from the Boma Plateau in South Sudan. It is rarely grown commercially due to very low yields, but its cup quality is extraordinary, often used by competitors in the World Barista Championship.",
+        "characteristics": {
+            "yieldPotential": "Very Low",
+            "diseaseResistance": "High (Resistant to CBD)",
+            "optimalProcessing": [
+                "washed",
+                "natural",
+                "experimental"
+            ],
+            "cupQuality": "Exceptional"
+        },
+        "famousProducers": [
+            "Granja La Esperanza (Colombia)",
+            "Inmaculada Coffee Farms"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "origami",
+            "siphon"
+        ],
+        "tastingNotes": "Exotic and spicy with notes of cardamom, eucalyptus, and stone fruit. Very clean and tea-like structure.",
+        "history": "A wild landrace variety discovered in South Sudan, near the Ethiopian border. It is a primary parent of the Castillo variety due to its disease resistance genes.",
+        "price": "Ultra-premium ($80-200+ per pound)"
+    },
+    {
+        "id": "yellow-bourbon",
+        "image": "/images/varietals/yellow-burbon-varietal.png",
+        "name": "Yellow Bourbon",
+        "origin": "Brazil",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "raisin",
+            "sweet",
+            "fruity",
+            "smooth"
+        ],
+        "idealAltitude": "1100-1800m",
+        "description": "Yellow Bourbon is a natural mutation of Red Bourbon where the cherries ripen to a bright yellow. It is widely believed in Brazil to have a superior cup quality to Red Bourbon due to higher fructose levels in the fruit.",
+        "characteristics": {
+            "yieldPotential": "Moderate",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "pulped natural",
+                "natural"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "Carmo de Minas (Brazil)",
+            "Fazenda Rainha"
+        ],
+        "idealBrewMethods": [
+            "espresso",
+            "french press"
+        ],
+        "tastingNotes": "Exceptionally sweet with notes of raisin, dried fruit, and caramel. Smooth, creamy body with mild acidity.",
+        "history": "First observation of yellow-fruited Bourbon in Brazil occurred in 1930. The IAC began selecting it in the 1940s.",
+        "price": "Moderate to Premium ($18-40 per pound)"
+    },
+    {
+        "id": "villalobos",
+        "image": "/images/varietals/villalobos-varietal.png",
+        "name": "Villalobos",
+        "origin": "Costa Rica",
+        "family": "Typica",
+        "flavorProfile": [
+            "citrus",
+            "apricot",
+            "sweet",
+            "floral"
+        ],
+        "idealAltitude": "1400-1800m",
+        "description": "Villalobos is a Typica mutation discovered in Costa Rica. It is adapted to high altitudes and poor soil, often found growing at sharp angles on mountainsides. It produces a very fine, sweet cup.",
+        "characteristics": {
+            "yieldPotential": "Moderate",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed",
+                "honey"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "West Valley (Costa Rica)",
+            "Tarrazú Farms"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "chemex"
+        ],
+        "tastingNotes": "Elegant acidity with stone fruit flavors like apricot and peach. Very sweet and floral finish.",
+        "history": "Discovered in the Western Valley of Costa Rica, specifically associated with the Villalobos family.",
+        "price": "Premium ($22-45 per pound)"
+    },
+    {
+        "id": "tekisic",
+        "image": "/images/varietals/tekisic-varietal.png",
+        "name": "Tekisic",
+        "origin": "El Salvador",
+        "family": "Bourbon",
+        "flavorProfile": [
+            "caramel",
+            "brown sugar",
+            "apple",
+            "balanced"
+        ],
+        "idealAltitude": "900-1500m",
+        "description": "Tekisic is a dwarf selection of Bourbon developed by the Salvadoran Institute for Coffee Research (ISIC). The name stands for 'Dwarf Bourbon' in the Nahuatl language (Tekiti) + ISIC. It combines the quality of Bourbon with better productivity.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "Low",
+            "optimalProcessing": [
+                "washed"
+            ],
+            "cupQuality": "Very Good"
+        },
+        "famousProducers": [
+            "El Salvador Estates",
+            "Guatemala Farms"
+        ],
+        "idealBrewMethods": [
+            "drip",
+            "french press"
+        ],
+        "tastingNotes": "Classic, structured cup. layered sweetness of caramel and brown sugar with crisp malic acidity like red apple.",
+        "history": "Developed by ISIC in El Salvador, released in the 1970s as an improvement on traditional Bourbon.",
+        "price": "Moderate ($15-30 per pound)"
+    },
+    {
+        "id": "batian",
+        "image": "/images/varietals/batian-varietal.png",
+        "name": "Batian",
+        "origin": "Kenya",
+        "family": "Hybrid (SL28 x SL34 x Rume Sudan x N39 x K7)",
+        "flavorProfile": [
+            "clean",
+            "citrus",
+            "black currant",
+            "fruit"
+        ],
+        "idealAltitude": "1500-2000m",
+        "description": "Batian is a modern disease-resistant variety released in Kenya in 2010. It was named after Mt. Kenya's highest peak. It breeds the cup quality of SL28 with the rust resistance of other varieties, offering farmers a sustainable high-quality option.",
+        "characteristics": {
+            "yieldPotential": "High",
+            "diseaseResistance": "High (CBD and Leaf Rust)",
+            "optimalProcessing": [
+                "washed"
+            ],
+            "cupQuality": "Excellent"
+        },
+        "famousProducers": [
+            "Kenya Coffee Research Institute",
+            "Smallholder Co-ops"
+        ],
+        "idealBrewMethods": [
+            "v60",
+            "aeropress"
+        ],
+        "tastingNotes": "Very similar to SL28 with bright citrus acidity and black currant notes, though sometimes considered slightly less intense.",
+        "history": "Released by the Coffee Research Foundation in Kenya in 2010 after decades of breeding.",
+        "price": "Premium ($20-45 per pound)"
+    }
+]

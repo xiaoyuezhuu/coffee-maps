@@ -1,0 +1,238 @@
+.page {
+    min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg,
+            var(--color-dark-roast) 0%,
+            var(--color-medium-roast) 50%,
+            var(--color-light-roast) 100%);
+    color: white;
+    padding: var(--spacing-4xl) 0 var(--spacing-3xl);
+    position: relative;
+    overflow: hidden;
+}
+
+.heroContainer {
+    position: relative;
+    z-index: 1;
+}
+
+.heroContent {
+    max-width: 800px;
+}
+
+.heroTitle {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.highlight {
+    background: linear-gradient(135deg, var(--color-colombian-citrus), var(--color-primary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.heroDescription {
+    font-size: var(--font-size-lg);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-2xl);
+    color: var(--color-milk);
+}
+
+.heroStats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--spacing-sm);
+}
+
+.statIcon {
+    font-size: 3rem;
+}
+
+.statLabel {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: white;
+}
+
+.statDesc {
+    font-size: var(--font-size-sm);
+    color: var(--color-cream);
+}
+
+/* Intro Section */
+.introSection {
+    padding: var(--spacing-3xl) 0;
+    background: var(--color-bg-secondary);
+}
+
+.introContent {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.introContent h2 {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.introContent p {
+    font-size: var(--font-size-base);
+    line-height: 1.8;
+    color: var(--color-text-secondary);
+}
+
+/* Methods Section */
+.methodsSection {
+    padding: var(--spacing-4xl) 0;
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.methodsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Comparison Section */
+.comparisonSection {
+    padding: var(--spacing-4xl) 0;
+    background: var(--color-bg-secondary);
+}
+
+.comparisonTable {
+    overflow-x: auto;
+    background: var(--color-bg-primary);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.comparisonTable table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.comparisonTable thead {
+    border-bottom: 2px solid var(--color-border);
+}
+
+.comparisonTable th {
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-text-primary);
+}
+
+.comparisonTable td {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.comparisonTable tr:last-child td {
+    border-bottom: none;
+}
+
+.methodName {
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+.profileTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+}
+
+.profileTag {
+    padding: 2px var(--spacing-xs);
+    background: var(--color-primary);
+    color: white;
+    border-radius: var(--radius-sm);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    opacity: 0.8;
+}
+
+/* CTA Section */
+.ctaSection {
+    padding: var(--spacing-4xl) 0;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-ethiopian-berry));
+    color: white;
+}
+
+.ctaContent {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.ctaContent h2 {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-md);
+    color: white;
+}
+
+.ctaContent p {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-cream);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: var(--spacing-3xl) 0 var(--spacing-2xl);
+    }
+
+    .heroTitle {
+        font-size: var(--font-size-3xl);
+    }
+
+    .heroStats {
+        grid-template-columns: 1fr;
+    }
+
+    .methodsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .comparisonTable {
+        padding: var(--spacing-md);
+    }
+
+    .comparisonTable th,
+    .comparisonTable td {
+        padding: var(--spacing-sm);
+        font-size: var(--font-size-xs);
+    }
+
+    .profileTags {
+        flex-direction: column;
+    }
+}

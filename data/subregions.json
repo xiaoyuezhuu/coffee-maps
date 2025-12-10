@@ -1,0 +1,670 @@
+[
+    {
+        "id": "yirgacheffe",
+        "name": "Yirgacheffe",
+        "country": "Ethiopia",
+        "region": "Sidamo Zone",
+        "emoji": "🌸",
+        "image": "/images/subregions/Yirgacheffe-Ethiopia-Falcon-Coffees.jpg",
+        "description": "Often called the 'jewel of Ethiopian coffee,' Yirgacheffe is world-renowned for its delicate, tea-like character and extraordinary floral complexity. This legendary subregion produces some of the most sought-after coffees globally.",
+        "altitude": "1,700-2,200m",
+        "climate": "Highland tropical with cool temperatures, abundant rainfall, and misty mornings that slow cherry maturation",
+        "soil": "Rich, fertile volcanic soil with excellent drainage",
+        "processing": [
+            "Washed",
+            "Natural"
+        ],
+        "harvest": "October-December (main), April-June (fly crop)",
+        "flavorProfile": [
+            "Floral",
+            "Jasmine",
+            "Bergamot",
+            "Citrus",
+            "Tea-like",
+            "Lemon",
+            "Blueberry"
+        ],
+        "acidity": "Bright and vibrant",
+        "body": "Light to Medium, silky",
+        "complexity": "Very High",
+        "famousFor": "Tea-like elegance, jasmine aromatics, and clean, bright profile that set the standard for washed African coffees",
+        "characteristics": "Delicate, clean cup with exceptional floral notes and citrus brightness. Washed processing creates light-bodied elegance while natural processing adds berry sweetness."
+    },
+    {
+        "id": "sidamo",
+        "name": "Sidamo (Sidama)",
+        "country": "Ethiopia",
+        "region": "Southern Highlands",
+        "emoji": "🍇",
+        "image": "/images/subregions/Sidamo (Sidama) Ethiopia.webp",
+        "description": "One of Ethiopia's most celebrated coffee regions, Sidamo encompasses numerous microclimates across 20+ districts. The diverse terroir creates a wide spectrum of exceptional flavor profiles.",
+        "altitude": "1,500-2,200m",
+        "climate": "Ideal coffee-growing climate with rich rainfall, moderate temperatures, and distinct wet/dry seasons",
+        "soil": "Volcanic soil rich in minerals and nutrients",
+        "processing": [
+            "Washed",
+            "Natural"
+        ],
+        "harvest": "October-January (main), May-July (fly crop)",
+        "flavorProfile": [
+            "Berry",
+            "Plum",
+            "Citrus",
+            "Wine-like",
+            "Honey",
+            "Chocolate",
+            "Spice"
+        ],
+        "acidity": "Bright and complex",
+        "body": "Full and rich",
+        "complexity": "Very High",
+        "famousFor": "Complex berry notes, wine-like qualities,and incredible diversity across its many woredas (districts)",
+        "characteristics": "Full-bodied with bright acidity and layers of fruit. Natural processing brings out deep berry and wine-like notes, while washed coffees showcase citrus and floral complexity."
+    },
+    {
+        "id": "guji",
+        "name": "Guji",
+        "country": "Ethiopia",
+        "region": "Oromia, Southern Ethiopia",
+        "emoji": "🫐",
+        "image": "/images/subregions/Guji Ethiopia.webp",
+        "description": "A rising star in the specialty coffee world, Guji has emerged from Sidamo's shadow to establish its own reputation for extraordinarily fruity, complex coffees with unique terroir characteristics.",
+        "altitude": "1,800-2,200m",
+        "climate": "High-altitude microclimate with volcanic influence, cool nights, and optimal rainfall distribution",
+        "soil": "Rich volcanic soil",
+        "processing": [
+            "Natural",
+            "Washed"
+        ],
+        "harvest": "October-December",
+        "flavorProfile": [
+            "Berry",
+            "Blueberry",
+            "Strawberry",
+            "Chocolate",
+            "Tropical Fruit",
+            "Floral",
+            "Winey"
+        ],
+        "acidity": "Vibrant and fruity",
+        "body": "Medium to Full, syrupy",
+        "complexity": "Very High",
+        "famousFor": "Intense natural processing that creates jammy, fruit-forward profiles with chocolate undertones. Hambella micro-region is particularly prized.",
+        "characteristics": "Rich, sweet, and explosively fruity. Natural processing on African raised beds creates juicy berry sweetness with floral aromatics and chocolate depth."
+    },
+    {
+        "id": "harrar",
+        "name": "Harrar",
+        "country": "Ethiopia",
+        "region": "Eastern Highlands",
+        "emoji": "🍷",
+        "image": "/images/subregions/Harrar Ethiopia.jpg",
+        "description": "From the ancient eastern highlands, Harr ar produces wildly fruity, wine-like coffees through traditional dry processing. This historic region has supplied coffee since the earliest days of coffee cultivation.",
+        "altitude": "1,400-2,000m",
+        "climate": "High-altitude, relatively dry climate with distinct seasonality",
+        "soil": "Rocky volcanic terrain",
+        "processing": [
+            "Natural/Dry"
+        ],
+        "harvest": "November-February",
+        "flavorProfile": [
+            "Blueberry",
+            "Wine-like",
+            "Dried Fruit",
+            "Chocolate",
+            "Spice",
+            "Apricot",
+            "Earthy"
+        ],
+        "acidity": "Medium, wine-like",
+        "body": "Full and bold",
+        "complexity": "High",
+        "famousFor": "Wild, fruity character reminiscent of blueberry wine. Traditional dry processing creates unique fermented fruit notes.",
+        "characteristics": "Bold, fruit-forward profile with wine-like fermentation notes. Dry processing creates intense dried fruit and blueberry flavors with earthy chocolate undertones."
+    },
+    {
+        "id": "huila",
+        "name": "Huila",
+        "country": "Colombia",
+        "region": "Southern Colombia",
+        "emoji": "🍊",
+        "image": "/images/subregions/Huila Colombia.webp",
+        "description": "Colombia's premier specialty coffee region and the country's largest producer. Huila received Denomination of Origin status in 2013, recognizing its exceptional and distinct quality characteristics.",
+        "altitude": "1,200-1,800m",
+        "climate": "Ideal coffee climate with year-round production, bathed by waters from the Magdalena River",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "March-June (main), October-December (mitaca)",
+        "flavorProfile": [
+            "Citrus",
+            "Caramel",
+            "Tropical Fruit",
+            "Wine-like",
+            "Pineapple",
+            "Cherry",
+            "Chocolate"
+        ],
+        "acidity": "Bright, wine-like",
+        "body": "Medium to Full",
+        "complexity": "Very High",
+        "famousFor": "Bright acidity with complex fruit notes and wine-like character. Year-round harvest produces consistently excellent coffee.",
+        "characteristics": "Vibrant, fruity coffees with pronounced acidity and tropical fruit notes. The region's diverse microclimates allow for exceptional complexity and sweetness."
+    },
+    {
+        "id": "narino",
+        "name": "Nariño",
+        "country": "Colombia",
+        "region": "Southwestern Colombia",
+        "emoji": "🌺",
+        "image": "/images/subregions/Nariño Colombia.webp",
+        "description": "Near the equator at extreme altitudes, Nariño's high-grown coffees mature slowly in cold nights and warm days, creating exceptional density and complexity. One of Colombia's Denomination of Origin regions.",
+        "altitude": "1,500-2,300m",
+        "climate": "High altitude with cold nights and warm days, slow cherry maturation",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "April-June (main), October-December (mitaca)",
+        "flavorProfile": [
+            "Citrus",
+            "Floral",
+            "Honey",
+            "Apple",
+            "Caramel",
+            "Grapefruit",
+            "Clean"
+        ],
+        "acidity": "Bright and intense",
+        "body": "Medium, silky",
+        "complexity": "Very High",
+        "famousFor": "Extreme altitude producing denser beans with intense aromatics, floral complexity, and pristine clarity",
+        "characteristics": "Clean, intensely aromatic coffees with floral notes and citrus brightness. The high altitude creates exceptional density and refined, complex profiles."
+    },
+    {
+        "id": "antioquia",
+        "name": "Antioquia",
+        "country": "Colombia",
+        "region": "Central Colombia",
+        "emoji": "🌰",
+        "image": "/images/subregions/Antioquia Colombia.jpg",
+        "description": "Colombia's second-largest producing region is evolving from traditional commodity coffee into a specialty powerhouse. High altitudes and cooler temperatures create distinctive nutty-chocolatey profiles.",
+        "altitude": "1,300-2,000m",
+        "climate": "Cooler temperatures at high altitudes with pronounced wet and dry seasons",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "September-December",
+        "flavorProfile": [
+            "Chocolate",
+            "Nuts",
+            "Caramel",
+            "Citrus",
+            "Berry",
+            "Brown Sugar"
+        ],
+        "acidity": "Moderate to Bright",
+        "body": "Medium to Full",
+        "complexity": "High",
+        "famousFor": "Balanced profiles with pronounced chocolate and nut character, combined with bright fruity notes from high-altitude growing",
+        "characteristics": "Smooth, approachable coffees with chocolatey sweetness and nutty undertones. Higher altitudes add fruity brightness to the classic Colombian profile."
+    },
+    {
+        "id": "tolima",
+        "name": "Tolima",
+        "country": "Colombia",
+        "region": "Central-Southern Colombia",
+        "emoji": "🍯",
+        "image": "/images/subregions/Tolima Colombia.jpg",
+        "description": "Colombia's third-largest producing region emphasizes organic and sustainable farming. The diverse microclimates create delicate, floral coffees with pronounced sweetness.",
+        "altitude": "1,200-1,900m",
+        "climate": "Varied microclimates with consistent rainfall",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "March-June (main), October-December (mitaca)",
+        "flavorProfile": [
+            "Caramel",
+            "Floral",
+            "Citrus",
+            "Smooth",
+            "Honey",
+            "Balanced"
+        ],
+        "acidity": "Medium, balanced",
+        "body": "Smooth and silky",
+        "complexity": "High",
+        "famousFor": "Delicate floral notes with caramel sweetness. Strong emphasis on organic and sustainable certifications.",
+        "characteristics": "Gentle, balanced coffees with floral aromatics and caramel sweetness. Smooth body and subtle complexity make these approachable yet refined."
+    },
+    {
+        "id": "cauca",
+        "name": "Cauca",
+        "country": "Colombia",
+        "region": "Southwestern Colombia",
+        "emoji": "🍒",
+        "image": "/images/subregions/Cauca Colombia.jpeg",
+        "description": "An emerging specialty region with Denomination of Origin status. Cauca's volcanic soils and high altitudes produce intensely fruity, sweet coffees gaining international recognition.",
+        "altitude": "1,700-2,100m",
+        "climate": "High-altitude tropical with rich volcanic influence",
+        "soil": "Rich volcanic soil",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "March-June (main), October-December (mitaca)",
+        "flavorProfile": [
+            "Fruity",
+            "Sweet",
+            "Cherry",
+            "Tropical Fruit",
+            "Caramel",
+            "Citrus"
+        ],
+        "acidity": "Bright and lively",
+        "body": "Medium",
+        "complexity": "High",
+        "famousFor": "Volcanic terroir creating sweet, fruit-forward coffees with cherry and tropical notes. Growing reputation in specialty markets.",
+        "characteristics": "Vibrant, fruity coffees with pronounced sweetness and cherry notes. The volcanic terroir imparts unique character distinct from other Colombian regions."
+    },
+    {
+        "id": "nyeri",
+        "name": "Nyeri",
+        "country": "Kenya",
+        "region": "Central Highlands, Mt. Kenya slopes",
+        "emoji": "🍇",
+        "image": "/images/subregions/Nyeri Kenya.jpg",
+        "description": "The crown jewel of Kenyan coffee, Nyeri produces intensely complex coffees with signature blackcurrant notes. This region's high altitudes and red volcanic soil create Kenya's most celebrated Cup of Excellence winners.",
+        "altitude": "1,600-2,200m",
+        "climate": "Cool highland climate with misty mornings, distinct wet/dry seasons, temperatures 15-25°C",
+        "soil": "Red volcanic soil with excellent drainage",
+        "processing": [
+            "Washed (double fermentation)"
+        ],
+        "harvest": "October-December (main), May-July (fly crop)",
+        "flavorProfile": [
+            "Blackcurrant",
+            "Wine-like",
+            "Citrus",
+            "Grapefruit",
+            "Berry",
+            "Vanilla",
+            "Complex"
+        ],
+        "acidity": "Very bright, wine-like",
+        "body": "Medium to Full, juicy",
+        "complexity": "Exceptional",
+        "famousFor": "Intense blackcurrant character, wine-like acidity, and layered complexity. SL-28 and SL-34 varietals thrive here.",
+        "characteristics": "Powerfully fruity with signature Kenyan blackcurrant intensity. Double fermentation washing creates sparkling acidity and pristine clarity."
+    },
+    {
+        "id": "kirinyaga",
+        "name": "Kirinyaga",
+        "country": "Kenya",
+        "region": "Eastern slopes of Mt. Kenya",
+        "emoji": "🍓",
+        "image": "/images/subregions/Kirinyaga Kenya.jpeg",
+        "description": "On Mount Kenya's eastern slopes, Kirinyaga produces exceptionally complex coffees rivaling Nyeri. The diverse microclimates and altitude variations create unique,fruit-forward profiles.",
+        "altitude": "1,300-1,900m",
+        "climate": "Favorable microclimate with 13-23°C temperatures, 1,000-1,400mm annual rainfall, two harvest seasons",
+        "soil": "Deep volcanic soil rich in phosphorus and organic matter",
+        "processing": [
+            "Washed (double fermentation)"
+        ],
+        "harvest": "October-January (main), June-August (fly crop)",
+        "flavorProfile": [
+            "Red Berries",
+            "Raspberry",
+            "Floral",
+            "Cranberry",
+            "Plum",
+            "Tea-like",
+            "Complex"
+        ],
+        "acidity": "Bright and vibrant",
+        "body": "Medium to Full, smooth",
+        "complexity": "Very High",
+        "famousFor": "Complex fruit flavors with more red fruit character than Nyeri. Floral undertones and juicy sweetness set it apart.",
+        "characteristics": "Vibrant red fruit notes with floral complexity. Fuller body than typical Kenyan coffees with smooth, sweet finish and tea-like elegance."
+    },
+    {
+        "id": "boquete",
+        "name": "Boquete",
+        "country": "Panama",
+        "region": "Chiriquí Province, Volcán Barú slopes",
+        "emoji": "🌼",
+        "image": "/images/subregions/Boquete Panama.jpg",
+        "description": "Home of the legendary Geisha varietal, Boquete gained international fame when Hacienda La Esmeralda's Geisha broke auction records. The 'bajareque' mist creates perfect growing conditions.",
+        "altitude": "1,200-1,800m",
+        "climate": "Cool microclimate with 'bajareque' mist from Pacific/Atlantic winds, abundant rainfall",
+        "soil": "Fertile volcanic soil from Barú Volcano eruptions 400+ years ago",
+        "processing": [
+            "Washed",
+            "Natural",
+            "Honey"
+        ],
+        "harvest": "December-March",
+        "flavorProfile": [
+            "Jasmine",
+            "Floral",
+            "Bergamot",
+            "Tropical Fruit",
+            "Citrus",
+            "Honey",
+            "Tea-like"
+        ],
+        "acidity": "Delicate and refined",
+        "body": "Light to Medium, silky",
+        "complexity": "Extraordinarily High",
+        "famousFor": "Geisha varietal that commands record prices. Hacienda La Esmeralda, Finca Elida, and Finca Deborah are world-renowned.",
+        "characteristics": "Ethereal floral aromatics with jasmine and bergamot dominating. Tea-like delicacy with tropical fruit sweetness and an exceptionally long, perfumed finish."
+    },
+    {
+        "id": "antigua",
+        "name": "Antigua",
+        "country": "Guatemala",
+        "region": "Southern Highlands, valley surrounded by volcanoes",
+        "emoji": "🍫",
+        "image": "/images/subregions/Antigua Guatemala.jpg",
+        "description": "Guatemala's most famous coffee region sits in a valley ringed by three volcanoes. The volcanic soil, high humidity, and perfect climate create distinctly creamy, chocolatey coffees.",
+        "altitude": "1,200-1,800m",
+        "climate": "Consistent climate with high humidity, volcanic influence, and stable weather patterns",
+        "soil": "Rich volcanic soil with mineral deposits",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "December-March",
+        "flavorProfile": [
+            "Chocolate",
+            "Caramel",
+            "Nuts",
+            "Citrus",
+            "Spice",
+            "Smooth",
+            "Floral"
+        ],
+        "acidity": "Vibrant and balanced",
+        "body": "Full, creamy texture",
+        "complexity": "High",
+        "famousFor": "Creamy body with chocolate and nut character. The volcanic terroir creates a signature full-bodied profile.",
+        "characteristics": "Rich, full-bodied coffees with pronounced chocolate and caramel notes. Smooth, creamy texture with balanced acidity and subtle spice complexity."
+    },
+    {
+        "id": "huehuetenango",
+        "name": "Huehuetenango",
+        "country": "Guatemala",
+        "region": "Western Highlands",
+        "emoji": "🫐",
+        "image": "/images/subregions/Huehuetenango Guatemala.jpeg",
+        "description": "Guatemala's highest and most remote growing region produces intensely fruity coffees. Dry hot winds from Mexico protect the high-altitude crops from frost, allowing exceptional slow maturation.",
+        "altitude": "1,500-2,000m",
+        "climate": "Unique microclimate with dry hot winds from Mexico protecting against frost, allowing high-altitude cultivation",
+        "soil": "Mineral-rich limestone and clay",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "December-April",
+        "flavorProfile": [
+            "Berry",
+            "Plum",
+            "Citrus",
+            "Wine-like",
+            "Chocolate",
+            "Caramel",
+            "Spice"
+        ],
+        "acidity": "Bright and crisp",
+        "body": "Medium to Full",
+        "complexity": "Very High",
+        "famousFor": "Intensely fruity notes with wine-like complexity. Some of Guatemala's highest-grown coffees with exceptional sweetness.",
+        "characteristics": "Bright, fruit-forward coffees with remarkable sweetness and complexity. The extreme altitude creates dense beans with layered berry and chocolate notes."
+    },
+    {
+        "id": "atitlan",
+        "name": "Atitlán",
+        "country": "Guatemala",
+        "region": "Southwestern Highlands, Lake Atitlán",
+        "emoji": "🌋",
+        "image": "/images/subregions/Atitlán Guatemala.jpeg",
+        "description": "Surrounding the stunning Lake Atitlán, this region's mineral-rich volcanic soil and lakeside microclimate create beautifully balanced coffees with chocolate and cherry notes.",
+        "altitude": "1,200-1,800m",
+        "climate": "Lake-influenced microclimate with volcanic terroir and mineral richness",
+        "soil": "Volcanic soil with high mineral content",
+        "processing": [
+            "Washed"
+        ],
+        "harvest": "December-March",
+        "flavorProfile": [
+            "Chocolate",
+            "Black Cherry",
+            "Floral",
+            "Citrus",
+            "Spice",
+            "Caramel"
+        ],
+        "acidity": "Bright and zesty",
+        "body": "Full and balanced",
+        "complexity": "High",
+        "famousFor": "Balanced acidity and body with pronounced chocolate and black cherry character. Lake microclimate creates unique terroir.",
+        "characteristics": "Harmonious coffees with excellent balance between acidity and body. Chocolate and cherry notes with floral undertones and zesty citrus finish."
+    },
+    {
+        "id": "tarrazu",
+        "name": "Tarrazú",
+        "country": "Costa Rica",
+        "region": "Central Valley, Interior Mountains",
+        "emoji": "☕",
+        "image": "/images/subregions/Tarrazú Costa Rica.jpg",
+        "description": "Costa Rica's largest and most famous region, called 'The Cradle of Costa Rican Coffee.' Tarrazú produces world-class Strictly Hard Bean (SHB) coffees with exceptional clarity and sweetness.",
+        "altitude": "1,200-1,900m",
+        "climate": "Distinct wet/dry seasons with volcanic influence, ideal coffee-growing temperatures",
+        "soil": "Rich volcanic soil",
+        "processing": [
+            "Washed",
+            "Honey"
+        ],
+        "harvest": "November-March",
+        "flavorProfile": [
+            "Chocolate",
+            "Vanilla",
+            "Citrus",
+            "Honey",
+            "Dried Fruit",
+            "Caramel",
+            "Clean"
+        ],
+        "acidity": "High, crisp",
+        "body": "Medium to Full, smooth",
+        "complexity": "High",
+        "famousFor": "Strictly Hard Bean (SHB) classification. Clean, bright cups with chocolate and vanilla notes. Micro-lots from small farms create distinct identities.",
+        "characteristics": "Clean, bright coffees with pronounced acidity and chocolate-vanilla sweetness. Dense beans from high altitude create excellent clarity and dried fruit complexity."
+    },
+    {
+        "id": "west-valley",
+        "name": "West Valley",
+        "country": "Costa Rica",
+        "region": "Naranjo, Palmares, San Ramón",
+        "emoji": "🍑",
+        "image": "/images/subregions/West Valley Costa Rica.jpg",
+        "description": "Contributing a quarter of Costa Rica's production, West Valley's diverse microclimates create fruit-forward coffees. The region's Naranjo subregion has won multiple Cup of Excellence awards.",
+        "altitude": "1,200-1,700m",
+        "climate": "Range of microclimates across the valley",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed",
+            "Honey"
+        ],
+        "harvest": "November-February",
+        "flavorProfile": [
+            "Peach",
+            "Citrus",
+            "Orange",
+            "Honey",
+            "Vanilla",
+            "Chocolate",
+            "Apricot"
+        ],
+        "acidity": "Pleasant and balanced",
+        "body": "Smooth and clean",
+        "complexity": "High",
+        "famousFor": "Fruity, citrus-forward profiles with pronounced peach and orange notes. Naranjo's award-winning Cup of Excellence lots.",
+        "characteristics": "Bright, fruit-forward coffees with excellent balance. Peach and citrus dominate with honey sweetness and smooth, clean body."
+    },
+    {
+        "id": "sul-de-minas",
+        "name": "Sul de Minas",
+        "country": "Brazil",
+        "region": "Southern Minas Gerais",
+        "emoji": "🌰",
+        "image": "/images/subregions/Sul de Minas Brazil.jpeg",
+        "description": "Brazil's quintessential coffee region with a tradition dating to the 18th century. Small to medium farms on rolling hills produce nearly 30% of all Brazilian coffee with diverse profiles.",
+        "altitude": "800-1,400m",
+        "climate": "Mild temperatures averaging 22°C, well-defined seasons, abundant rainfall",
+        "soil": "Fertile highland soil",
+        "processing": [
+            "Natural",
+            "Pulped Natural",
+            "Washed"
+        ],
+        "harvest": "May-September",
+        "flavorProfile": [
+            "Chocolate",
+            "Caramel",
+            "Nuts",
+            "Berry",
+            "Citrus",
+            "Sweet",
+            "Balanced"
+        ],
+        "acidity": "Low to Medium",
+        "body": "Full and rich",
+        "complexity": "Medium to High",
+        "famousFor": "Versatile profiles ranging from chocolatey-nutty to fruity-citrus. Represents classic Brazilian coffee character with modern specialty potential.",
+        "characteristics": "Full-bodied coffees with pronounced sweetness. Traditional pulped natural processing creates chocolate-caramel notes, while newer washed processing reveals citrus and berry."
+    },
+    {
+        "id": "cerrado",
+        "name": "Cerrado Mineiro",
+        "country": "Brazil",
+        "region": "Northwest Minas Gerais",
+        "emoji": "🍯",
+        "image": "/images/subregions/Cerrado Mineiro Brazil.jpg",
+        "description": "Brazil's first Denomination of Origin coffee region (2013). The flat terrain, consistent climate, and mechanized farming create remarkably uniform, sweet coffees with nutty character.",
+        "altitude": "800-1,300m",
+        "climate": "Distinct seasons with humid summer and dry winter, consistent and predictable",
+        "soil": "Mineral-rich cerrado soil",
+        "processing": [
+            "Natural",
+            "Pulped Natural"
+        ],
+        "harvest": "May-September",
+        "flavorProfile": [
+            "Sweet",
+            "Nuts",
+            "Chocolate",
+            "Caramel",
+            "Tropical Fruit",
+            "Honey",
+            "Smooth"
+        ],
+        "acidity": "Medium, balanced",
+        "body": "Medium to Full, smooth",
+        "complexity": "Medium to High",
+        "famousFor": "Designation of Origin status recognizing consistent quality. Sweet, nutty profiles with pronounced caramel and tropical fruit notes.",
+        "characteristics": "Consistent, sweet coffees with nutty-chocolate base and tropical fruit brightness. The reliable climate creates dependable quality year after year."
+    },
+    {
+        "id": "mogiana",
+        "name": "Mogiana",
+        "country": "Brazil",
+        "region": "São Paulo / Minas Gerais border",
+        "emoji": "🍫",
+        "image": "/images/subregions/Mogiana Brazil.webp",
+        "description": "Straddling São Paulo and Minas Gerais, Mogiana's high altitude (for Brazil) and rich soil create smooth, chocolatey coffees. This historic region produces some of Brazil's finest specialty lots.",
+        "altitude": "900-1,400m",
+        "climate": "Cooler temperatures due to higher altitude, well-distributed rainfall",
+        "soil": "Red volcanic soil (terra roxa)",
+        "processing": [
+            "Pulped Natural",
+            "Natural",
+            "Washed"
+        ],
+        "harvest": "May-September",
+        "flavorProfile": [
+            "Chocolate",
+            "Nuts",
+            "Caramel",
+            "Smooth",
+            "Low Acid",
+            "Sweet",
+            "Creamy"
+        ],
+        "acidity": "Low and mild",
+        "body": "Full and creamy",
+        "complexity": "Medium",
+        "famousFor": "Smooth, low-acid profiles with pronounced chocolate and nut character. Ideal for espresso blends and those preferring mellow coffee.",
+        "characteristics": "Exceptionally smooth coffees with creamy body and low acidity. Chocolate and nut notes dominate with caramel sweetness and a clean, mellow finish."
+    },
+    {
+        "id": "embu",
+        "name": "Embu",
+        "country": "Kenya",
+        "region": "Eastern Province, Mt. Kenya foothills",
+        "emoji": "🍋",
+        "image": "/images/subregions/Embu Kenya.jpg",
+        "description": "A smaller but distinguished Kenyan region at Mt. Kenya's base. Embu produces balanced, sweet coffees with citrus complexity—less intense than Nyeri but equally refined and elegant.",
+        "altitude": "1,300-1,900m",
+        "climate": "Highland tropical with moderate rainfall and cool temperatures",
+        "soil": "Volcanic soil",
+        "processing": [
+            "Washed (double fermentation)"
+        ],
+        "harvest": "October-December (main), June-July (fly crop)",
+        "flavorProfile": [
+            "Citrus",
+            "Sweet",
+            "Balanced",
+            "Berry",
+            "Floral",
+            "Clean"
+        ],
+        "acidity": "Bright but balanced",
+        "body": "Medium, smooth",
+        "complexity": "High",
+        "famousFor": "Balanced Kenyan profile with less intensity than Nyeri—sweet, refined, and accessible while maintaining complexity.",
+        "characteristics": "Elegant coffees with pronounced sweetness and citrus brightness. Less aggressive than Nyeri but equally complex, offering refined berry and floral notes."
+    },
+    {
+        "id": "volcan",
+        "name": "Volcán",
+        "country": "Panama",
+        "region": "Chiriquí Province, Volcán Barú",
+        "emoji": "🏔️",
+        "image": "/images/subregions/Volcán Panama.jpeg",
+        "description": "Sharing Volcán Barú's slopes with Boquete, Volcán produces exceptional Geisha and other varieties. The volcanic terroir and high altitude create sweet, complex coffees gaining recognition.",
+        "altitude": "1,200-1,900m",
+        "climate": "Cool highland climate with volcanic influence and Pacific/Atlantic wind patterns",
+        "soil": "Volcanic soil from Barú Volcano",
+        "processing": [
+            "Washed",
+            "Natural",
+            "Honey"
+        ],
+        "harvest": "December-March",
+        "flavorProfile": [
+            "Sweet",
+            "Citrus",
+            "Floral",
+            "Complex",
+            "Tropical Fruit",
+            "Honey"
+        ],
+        "acidity": "Bright and clean",
+        "body": "Medium, silky",
+        "complexity": "Very High",
+        "famousFor": "Emerging Geisha producer alongside Boquete. Volcanic terroir creates unique sweetness and complexity distinct from neighboring Boquete.",
+        "characteristics": "Sweet, complex coffees with pronounced citrus and floral notes. Volcanic influence creates mineral complexity and refined tropical fruit sweetness."
+    }
+]

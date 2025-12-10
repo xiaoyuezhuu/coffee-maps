@@ -1,0 +1,240 @@
+.page {
+    min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg,
+            var(--color-espresso) 0%,
+            var(--color-medium-roast) 100%);
+    color: white;
+    padding: var(--spacing-4xl) 0 var(--spacing-3xl);
+    position: relative;
+}
+
+.heroContainer {
+    position: relative;
+    z-index: 1;
+}
+
+.heroContent {
+    max-width: 800px;
+}
+
+.heroTitle {
+    font-size: var(--font-size-4xl);
+    margin-bottom: var(--spacing-lg);
+}
+
+.highlight {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.heroDescription {
+    font-size: var(--font-size-lg);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-cream);
+}
+
+.heroFeatures {
+    display: flex;
+    gap: var(--spacing-xl);
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-weight: 600;
+}
+
+.featureIcon {
+    font-size: 1.5rem;
+}
+
+/* Comparison Section */
+.comparisonSection {
+    padding: var(--spacing-3xl) 0;
+    background: var(--color-bg-secondary);
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.sectionSubtitle {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.comparisonGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.comparisonCard {
+    background: var(--color-bg-primary);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    transition: all var(--transition-fast);
+}
+
+.comparisonCard:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.comparisonCard h3 {
+    font-size: var(--font-size-base);
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text-primary);
+}
+
+.comparisonDetail {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--spacing-xs) 0;
+    border-bottom: 1px solid var(--color-border);
+    margin-bottom: var(--spacing-xs);
+}
+
+.comparisonDetail:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.comparisonDetail .label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-tertiary);
+    font-weight: 600;
+}
+
+.comparisonDetail .value {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-secondary);
+}
+
+/* Methods Section */
+.methodsSection {
+    padding: var(--spacing-4xl) 0;
+}
+
+.methodsGrid {
+    display: grid;
+    gap: var(--spacing-2xl);
+}
+
+/* Science Section */
+.scienceSection {
+    padding: var(--spacing-4xl) 0;
+    background: linear-gradient(135deg,
+            var(--color-bg-secondary) 0%,
+            var(--color-bg-primary) 100%);
+}
+
+.scienceContent {}
+
+.scienceContent h2 {
+    text-align: center;
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.scienceGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.scienceCard {
+    background: var(--color-bg-primary);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--color-border);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.scienceCard:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+    border-color: var(--color-primary);
+}
+
+.scienceIcon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: var(--spacing-md);
+}
+
+.scienceCard h3 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-md);
+    color: var(--color-primary);
+}
+
+.scienceCard p {
+    font-size: var(--font-size-sm);
+    line-height: 1.7;
+    color: var(--color-text-secondary);
+    text-align: left;
+}
+
+/* CTA Section */
+.ctaSection {
+    padding: var(--spacing-4xl) 0;
+    background: var(--color-espresso);
+    color: white;
+}
+
+.ctaContent {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.ctaContent h2 {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-md);
+    color: white;
+}
+
+.ctaContent p {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-xl);
+    color: var(--color-cream);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero {
+        padding: var(--spacing-3xl) 0 var(--spacing-2xl);
+    }
+
+    .heroTitle {
+        font-size: var(--font-size-3xl);
+    }
+
+    .heroFeatures {
+        flex-direction: column;
+        gap: var(--spacing-md);
+    }
+
+    .comparisonGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .scienceGrid {
+        grid-template-columns: 1fr;
+    }
+}

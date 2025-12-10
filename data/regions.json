@@ -1,0 +1,303 @@
+[
+    {
+        "id": "ethiopia",
+        "name": "Ethiopia",
+        "country": "Ethiopia",
+        "coordinates": {
+            "lat": 9.0,
+            "lng": 38.7
+        },
+        "altitude": "1500-2200m",
+        "climate": "Tropical with distinct wet and dry seasons",
+        "description": "Ethiopia is considered the birthplace of coffee, where arabica coffee was first discovered in the forests of Kaffa. Ethiopian coffee is renowned for its incredible diversity, complex fruit and floral notes, and distinctive processing methods. The country produces both wild 'heirloom' varietal blends and cultivated varieties.",
+        "dominantVarietals": [
+            "heirloom",
+            "indigenous varieties",
+            "74110",
+            "74112"
+        ],
+        "flavorCharacteristics": [
+            "floral",
+            "berry",
+            "citrus",
+            "winey",
+            "tea-like",
+            "jasmine",
+            "blueberry"
+        ],
+        "processingMethods": [
+            "natural",
+            "washed",
+            "honey"
+        ],
+        "notableProducers": [
+            "Yirgacheffe cooperatives",
+            "Guji zone farms",
+            "Sidama cooperatives",
+            "Harrar region farms"
+        ],
+        "famousRegions": [
+            "Yirgacheffe",
+            "Sidama",
+            "Guji",
+            "Limu",
+            "Jimma",
+            "Harrar"
+        ],
+        "harvestSeason": "October - December",
+        "annualProduction": "~400,000 metric tons",
+        "history": "Coffee's origin story begins in Ethiopia around the 9th century. Legend tells of Kaldi the goatherd discovering coffee when his goats became energized after eating coffee cherries. Ethiopian coffee remains true to its wild roots with incredible genetic diversity.",
+        "culturalSignificance": "Coffee ceremony ('Jebena Buna') is central to Ethiopian culture, representing hospitality and community. Ethiopia consumes about half of its production domestically.",
+        "sustainability": "Mix of organic forest coffee, semi-forest, and plantation systems. Focus on preserving wild coffee genetics and traditional farming."
+    },
+    {
+        "id": "colombia",
+        "name": "Colombia",
+        "country": "Colombia",
+        "coordinates": {
+            "lat": 4.5,
+            "lng": -74.3
+        },
+        "altitude": "1200-2000m",
+        "climate": "Tropical with two rainy seasons allowing two harvests",
+        "description": "Colombia is one of the world's largest producers of high-quality arabica coffee. The country's diverse microclimates, volcanic soil, and dedication to quality have made Colombian coffee synonymous with balanced, clean cups. The Coffee Cultural Landscape of Colombia is a UNESCO World Heritage site.",
+        "dominantVarietals": [
+            "caturra",
+            "castillo",
+            "colombia",
+            "bourbon",
+            "typica"
+        ],
+        "flavorCharacteristics": [
+            "balanced",
+            "caramel",
+            "nuts",
+            "citrus",
+            "chocolate",
+            "red fruit"
+        ],
+        "processingMethods": [
+            "washed",
+            "honey",
+            "natural (increasing)"
+        ],
+        "notableProducers": [
+            "Finca El Ocaso",
+            "Café Granja La Esperanza",
+            "Las Margaritas",
+            "Various FNC cooperatives"
+        ],
+        "famousRegions": [
+            "Huila",
+            "Nariño",
+            "Antioquia",
+            "Tolima",
+            "Cauca",
+            "Valle del Cauca"
+        ],
+        "harvestSeason": "Main: September - December; Fly: April - June",
+        "annualProduction": "~850,000 metric tons",
+        "history": "Coffee arrived in Colombia in the early 1700s via Jesuit priests. Large-scale production began in the 1800s. The Colombian Coffee Growers Federation (FNC) was founded in 1927 and has been instrumental in maintaining quality and supporting farmers.",
+        "culturalSignificance": "Coffee is central to Colombian identity. Juan Valdez character represents the dedication of Colombian coffee farmers. Coffee farming supports over 540,000 families.",
+        "sustainability": "Leader in sustainable coffee production with extensive shade-grown coffee. FNC promotes environmentally friendly practices and farmer support programs."
+    },
+    {
+        "id": "kenya",
+        "name": "Kenya",
+        "country": "Kenya",
+        "coordinates": {
+            "lat": -0.02,
+            "lng": 37.9
+        },
+        "altitude": "1400-2000m",
+        "climate": "Tropical with two rainy seasons",
+        "description": "Kenyan coffee is legendary for its bright acidity, full body, and complex fruity flavors. The unique Kenyan processing method (double fermentation) and rigorous grading system (AA, AB, etc.) contribute to consistently exceptional quality. Kenya's auction system ensures transparency and quality control.",
+        "dominantVarietals": [
+            "SL28",
+            "SL34",
+            "Ruiru 11",
+            "Batian"
+        ],
+        "flavorCharacteristics": [
+            "black currant",
+            "citrus",
+            "berry",
+            "winey",
+            "bright acidity",
+            "complex",
+            "tomato"
+        ],
+        "processingMethods": [
+            "washed (Kenyan double fermentation)",
+            "experimental naturals"
+        ],
+        "notableProducers": [
+            "Kirinyaga cooperatives",
+            "Nyeri factories",
+            "Kiambu estates",
+            "Muranga producers"
+        ],
+        "famousRegions": [
+            "Nyeri",
+            "Kirinyaga",
+            "Embu",
+            "Kiambu",
+            "Muranga"
+        ],
+        "harvestSeason": "Main: October - December; Fly: May - July",
+        "annualProduction": "~50,000 metric tons",
+        "history": "Coffee brought to Kenya by French missionaries in the late 1800s. Commercial cultivation began under British colonial rule. Post-independence Kenya developed its unique processing and auction system. SL varietals developed in the 1930s-1950s.",
+        "culturalSignificance": "Coffee is a major export crop supporting over 600,000 small-scale farmers.The auction system in Nairobi is central to the global specialty coffee market.",
+        "sustainability": "Focus on small-holder cooperatives and factories. Challenges include climate change and coffee berry disease. Programs for farmer education and sustainable practices ongoing."
+    },
+    {
+        "id": "panama",
+        "name": "Panama",
+        "country": "Panama",
+        "coordinates": {
+            "lat": 8.5,
+            "lng": -82.0
+        },
+        "altitude": "1400-1900m",
+        "climate": "Tropical with distinct wet and dry seasons",
+        "description": "Panama gained fame in the specialty coffee world through its Gesha varietal, particularly from Hacienda La Esmeralda. The Boquete region's volcanic soil and unique microclimate create ideal conditions for producing some of the world's most expensive and sought-after coffees. The Best of Panama auction showcases exceptional lots.",
+        "dominantVarietals": [
+            "gesha",
+            "caturra",
+            "catuai",
+            "typica"
+        ],
+        "flavorCharacteristics": [
+            "floral",
+            "jasmine",
+            "tropical fruit",
+            "bergamot",
+            "complex",
+            "tea-like",
+            "sweet"
+        ],
+        "processingMethods": [
+            "washed",
+            "natural",
+            "honey",
+            "experimental"
+        ],
+        "notableProducers": [
+            "Hacienda La Esmeralda",
+            "Ninety Plus",
+            "Finca Deborah",
+            "Elida Estate",
+            "Carmen Estate"
+        ],
+        "famousRegions": [
+            "Boquete",
+            "Volcán",
+            "Renacimiento"
+        ],
+        "harvestSeason": "December - March",
+        "annualProduction": "~6,000 metric tons (small but premium)",
+        "history": "Coffee introduced in the early 1900s. Panama remained relatively unknown until the 2004 Best of Panama competition when Hacienda La Esmeralda's Gesha broke price records and put Panamanian coffee on the global map.",
+        "culturalSignificance": "While small in volume, Panama is hugely influential in specialty coffee. The Best of Panama auction is a major event in the coffee calendar, often setting record prices.",
+        "sustainability": "Focus on high-quality, low-volume production. Many estates practice shade-growing and environmental conservation. Premium pricing supports sustainable farming practices."
+    },
+    {
+        "id": "brazil",
+        "name": "Brazil",
+        "country": "Brazil",
+        "coordinates": {
+            "lat": -14.2,
+            "lng": -51.9
+        },
+        "altitude": "800-1300m",
+        "climate": "Tropical to subtropical, lower altitudes than most origins",
+        "description": "Brazil is the world's largest coffee producer, accounting for about one-third of global coffee production. While historically known for commodity-grade coffee, Brazil now produces exceptional specialty lots, particularly natural processed coffees with chocolate and nut characteristics. Brazilian farms range from small family holdings to massive estates.",
+        "dominantVarietals": [
+            "bourbon",
+            "catuai",
+            "mundo novo",
+            "icatu",
+            "yellow bourbon"
+        ],
+        "flavorCharacteristics": [
+            "chocolate",
+            "nuts",
+            "caramel",
+            "low acidity",
+            "heavy body",
+            "sweet"
+        ],
+        "processingMethods": [
+            "natural",
+            "pulped natural",
+            "washed"
+        ],
+        "notableProducers": [
+            "Fazenda Santa Ines",
+            "Daterra Estate",
+            "Fazenda Ambiental Fortaleza",
+            "Carmo Coffees"
+        ],
+        "famousRegions": [
+            "Minas Gerais (Cerrado, Sul de Minas)",
+            "São Paulo",
+            "Bahia",
+            "Espírito Santo"
+        ],
+        "harvestSeason": "May - September",
+        "annualProduction": "~3,000,000 metric tons (world's largest)",
+        "history": "Coffee arrived in Brazil in 1727. By the 1840s, Brazil became the world's largest producer. Coffee drove Brazilian economy and development for centuries. The country pioneered mechanical harvesting and modernfarming techniques.",
+        "culturalSignificance": "Coffee is deeply ingrained in Brazilian culture and economy. The country's cafezinho (small strong coffee) is served throughout the day. Coffee production has shaped Brazilian history and landscape.",
+        "sustainability": "Mix of large mechanized farms and smaller operations. Leading innovations in sustainable farming, technology, and processing. Rainforest Alliance and organic certifications growing."
+    },
+    {
+        "id": "guatemala",
+        "name": "Guatemala",
+        "country": "Guatemala",
+        "coordinates": {
+            "lat": 15.8,
+            "lng": -90.2
+        },
+        "altitude": "1300-2000m",
+        "climate": "Varied microclimates with distinct regional characteristics",
+        "description": "Guatemala produces some of Central America's most complex and varied coffees thanks to its diverse microclimates, volcanic soils, and altitude variations. Each of Guatemala's eight coffee regions has distinct characteristics. Antigua is particularly famous for its balanced, complex coffees with chocolate and spice notes.",
+        "dominantVarietals": [
+            "bourbon",
+            "caturra",
+            "catuai",
+            "gesha",
+            "pacamara"
+        ],
+        "flavorCharacteristics": [
+            "chocolate",
+            "spice",
+            "floral",
+            "caramel",
+            "fruit",
+            "balanced acidity"
+        ],
+        "processingMethods": [
+            "washed",
+            "honey",
+            "natural"
+        ],
+        "notableProducers": [
+            "Finca El Injerto",
+            "Finca Bella Vista",
+            "San Sebastián",
+            "Various Antigua estates"
+        ],
+        "famousRegions": [
+            "Antigua",
+            "Huehuetenango",
+            "Atitlán",
+            "Cobán",
+            "Fraijanes",
+            "Acatenango"
+        ],
+        "harvestSeason": "December - March",
+        "annualProduction": "~250,000 metric tons",
+        "history": "Coffee introduced by Jesuits in mid-1700s. Large-scale production began in 1850s. Guatemala's eight designated coffee regions ensure terroir-specific quality. Post-civil war (1996), focus shifted to specialty coffee and quality over volume.",
+        "culturalSignificance": "Coffee is Guatemala's primary export and supports indigenous communities. Traditional shade-grown methods preserve bird habitats and biodiversity.",
+        "sustainability": "Strong focus on shade-grown coffee preserving biodiversity. Many cooperatives support indigenous communities. Organic and fair trade certifications common."
+    }
+]
